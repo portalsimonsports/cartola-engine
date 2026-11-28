@@ -5,7 +5,7 @@
   "ano": 2026,
   "rodada": 37,
   "tipo": "ECONOMICO",
-  "atualizado_em": "2026-11-27T20:19:45.906Z",
+  "atualizado_em": "2026-11-28T19:49:45.087Z",
   "dados": [
     {
       "rodada": 37,
@@ -15,7 +15,7 @@
       "nome": "Gabriel Batista",
       "clube": "BOT",
       "preco": 6.45,
-      "exp_score": 3.7534,
+      "exp_score": 3.7633,
       "atleta_id": 98333
     },
     {
@@ -26,7 +26,7 @@
       "nome": "Angileri",
       "clube": "COR",
       "preco": 7.01,
-      "exp_score": 5.731,
+      "exp_score": 5.7455,
       "atleta_id": 98720
     },
     {
@@ -37,7 +37,7 @@
       "nome": "Aguirre",
       "clube": "INT",
       "preco": 6.01,
-      "exp_score": 5.0263,
+      "exp_score": 5.0384,
       "atleta_id": 110510
     },
     {
@@ -48,7 +48,7 @@
       "nome": "Thiago Santos",
       "clube": "CFC",
       "preco": 5.53,
-      "exp_score": 3.0176,
+      "exp_score": 2.837,
       "atleta_id": 78855
     },
     {
@@ -59,7 +59,7 @@
       "nome": "Wallace",
       "clube": "GRE",
       "preco": 8.85,
-      "exp_score": 5.4051,
+      "exp_score": 5.4652,
       "atleta_id": 130307
     },
     {
@@ -70,19 +70,8 @@
       "nome": "Gustavo Henrique",
       "clube": "SAN",
       "preco": 5.41,
-      "exp_score": 3.5978,
+      "exp_score": 3.5834,
       "atleta_id": 141776
-    },
-    {
-      "rodada": 37,
-      "tipo": "ECONOMICO",
-      "status": "TITULAR",
-      "pos": "MEI",
-      "nome": "Bernard",
-      "clube": "CAM",
-      "preco": 5.2,
-      "exp_score": 3.4305,
-      "atleta_id": 72460
     },
     {
       "rodada": 37,
@@ -92,8 +81,19 @@
       "nome": "Rodrigo Nestor",
       "clube": "BAH",
       "preco": 6.07,
-      "exp_score": 3.8683,
+      "exp_score": 3.987,
       "atleta_id": 106822
+    },
+    {
+      "rodada": 37,
+      "tipo": "ECONOMICO",
+      "status": "TITULAR",
+      "pos": "MEI",
+      "nome": "Bernard",
+      "clube": "CAM",
+      "preco": 5.2,
+      "exp_score": 3.419,
+      "atleta_id": 72460
     },
     {
       "rodada": 37,
@@ -103,8 +103,19 @@
       "nome": "Tarzia",
       "clube": "VIT",
       "preco": 6.71,
-      "exp_score": 4.6947,
+      "exp_score": 4.6672,
       "atleta_id": 143153
+    },
+    {
+      "rodada": 37,
+      "tipo": "ECONOMICO",
+      "status": "TITULAR",
+      "pos": "ATA",
+      "nome": "Samuel Lino",
+      "clube": "FLA",
+      "preco": 14.72,
+      "exp_score": 10.7648,
+      "atleta_id": 98873
     },
     {
       "rodada": 37,
@@ -114,19 +125,8 @@
       "nome": "Leozinho",
       "clube": "CAP",
       "preco": 7.89,
-      "exp_score": 4.6347,
+      "exp_score": 4.6083,
       "atleta_id": 123101
-    },
-    {
-      "rodada": 37,
-      "tipo": "ECONOMICO",
-      "status": "TITULAR",
-      "pos": "ATA",
-      "nome": "Vitinho",
-      "clube": "INT",
-      "preco": 9.61,
-      "exp_score": 5.6441,
-      "atleta_id": 101960
     },
     {
       "rodada": 37,
@@ -136,7 +136,7 @@
       "nome": "Rafael Lacerda",
       "clube": "VIT",
       "preco": 9.16,
-      "exp_score": 5.1688,
+      "exp_score": 5.1384,
       "atleta_id": 106907
     },
     {
@@ -147,7 +147,7 @@
       "nome": "Diógenes",
       "clube": "SAN",
       "preco": 5.04,
-      "exp_score": 2.5679,
+      "exp_score": 2.6027,
       "atleta_id": 113690
     },
     {
@@ -158,7 +158,7 @@
       "nome": "Ryan Augusto",
       "clube": "RBB",
       "preco": 5.48,
-      "exp_score": 3.2797,
+      "exp_score": 3.2881,
       "atleta_id": 148125
     },
     {
@@ -169,7 +169,7 @@
       "nome": "Luan Peres",
       "clube": "SAN",
       "preco": 5.28,
-      "exp_score": 3.4773,
+      "exp_score": 3.5243,
       "atleta_id": 84847
     },
     {
@@ -177,11 +177,11 @@
       "tipo": "ECONOMICO",
       "status": "RESERVA",
       "pos": "MEI",
-      "nome": "Zé Vitor",
-      "clube": "VIT",
-      "preco": 5.18,
-      "exp_score": 3.0535,
-      "atleta_id": 107256
+      "nome": "Neto Moura",
+      "clube": "MIR",
+      "preco": 4.4,
+      "exp_score": 2.3143,
+      "atleta_id": 87742
     },
     {
       "rodada": 37,
@@ -191,7 +191,7 @@
       "nome": "Fernando",
       "clube": "RBB",
       "preco": 6.61,
-      "exp_score": 4.0701,
+      "exp_score": 4.0448,
       "atleta_id": 100695
     }
   ],
@@ -207,7 +207,7 @@
       "nome": "Gabriel Batista",
       "clube": "BOT",
       "preco": 6.45,
-      "exp_score": 3.7534,
+      "exp_score": 3.7633,
       "atleta_id": 98333
     },
     {
@@ -218,7 +218,7 @@
       "nome": "Angileri",
       "clube": "COR",
       "preco": 7.01,
-      "exp_score": 5.731,
+      "exp_score": 5.7455,
       "atleta_id": 98720
     },
     {
@@ -229,7 +229,7 @@
       "nome": "Aguirre",
       "clube": "INT",
       "preco": 6.01,
-      "exp_score": 5.0263,
+      "exp_score": 5.0384,
       "atleta_id": 110510
     },
     {
@@ -240,7 +240,7 @@
       "nome": "Thiago Santos",
       "clube": "CFC",
       "preco": 5.53,
-      "exp_score": 3.0176,
+      "exp_score": 2.837,
       "atleta_id": 78855
     },
     {
@@ -251,7 +251,7 @@
       "nome": "Wallace",
       "clube": "GRE",
       "preco": 8.85,
-      "exp_score": 5.4051,
+      "exp_score": 5.4652,
       "atleta_id": 130307
     },
     {
@@ -262,19 +262,8 @@
       "nome": "Gustavo Henrique",
       "clube": "SAN",
       "preco": 5.41,
-      "exp_score": 3.5978,
+      "exp_score": 3.5834,
       "atleta_id": 141776
-    },
-    {
-      "rodada": 37,
-      "tipo": "ECONOMICO",
-      "status": "TITULAR",
-      "pos": "MEI",
-      "nome": "Bernard",
-      "clube": "CAM",
-      "preco": 5.2,
-      "exp_score": 3.4305,
-      "atleta_id": 72460
     },
     {
       "rodada": 37,
@@ -284,8 +273,19 @@
       "nome": "Rodrigo Nestor",
       "clube": "BAH",
       "preco": 6.07,
-      "exp_score": 3.8683,
+      "exp_score": 3.987,
       "atleta_id": 106822
+    },
+    {
+      "rodada": 37,
+      "tipo": "ECONOMICO",
+      "status": "TITULAR",
+      "pos": "MEI",
+      "nome": "Bernard",
+      "clube": "CAM",
+      "preco": 5.2,
+      "exp_score": 3.419,
+      "atleta_id": 72460
     },
     {
       "rodada": 37,
@@ -295,8 +295,19 @@
       "nome": "Tarzia",
       "clube": "VIT",
       "preco": 6.71,
-      "exp_score": 4.6947,
+      "exp_score": 4.6672,
       "atleta_id": 143153
+    },
+    {
+      "rodada": 37,
+      "tipo": "ECONOMICO",
+      "status": "TITULAR",
+      "pos": "ATA",
+      "nome": "Samuel Lino",
+      "clube": "FLA",
+      "preco": 14.72,
+      "exp_score": 10.7648,
+      "atleta_id": 98873
     },
     {
       "rodada": 37,
@@ -306,19 +317,8 @@
       "nome": "Leozinho",
       "clube": "CAP",
       "preco": 7.89,
-      "exp_score": 4.6347,
+      "exp_score": 4.6083,
       "atleta_id": 123101
-    },
-    {
-      "rodada": 37,
-      "tipo": "ECONOMICO",
-      "status": "TITULAR",
-      "pos": "ATA",
-      "nome": "Vitinho",
-      "clube": "INT",
-      "preco": 9.61,
-      "exp_score": 5.6441,
-      "atleta_id": 101960
     },
     {
       "rodada": 37,
@@ -328,7 +328,7 @@
       "nome": "Rafael Lacerda",
       "clube": "VIT",
       "preco": 9.16,
-      "exp_score": 5.1688,
+      "exp_score": 5.1384,
       "atleta_id": 106907
     },
     {
@@ -339,7 +339,7 @@
       "nome": "Diógenes",
       "clube": "SAN",
       "preco": 5.04,
-      "exp_score": 2.5679,
+      "exp_score": 2.6027,
       "atleta_id": 113690
     },
     {
@@ -350,7 +350,7 @@
       "nome": "Ryan Augusto",
       "clube": "RBB",
       "preco": 5.48,
-      "exp_score": 3.2797,
+      "exp_score": 3.2881,
       "atleta_id": 148125
     },
     {
@@ -361,7 +361,7 @@
       "nome": "Luan Peres",
       "clube": "SAN",
       "preco": 5.28,
-      "exp_score": 3.4773,
+      "exp_score": 3.5243,
       "atleta_id": 84847
     },
     {
@@ -369,11 +369,11 @@
       "tipo": "ECONOMICO",
       "status": "RESERVA",
       "pos": "MEI",
-      "nome": "Zé Vitor",
-      "clube": "VIT",
-      "preco": 5.18,
-      "exp_score": 3.0535,
-      "atleta_id": 107256
+      "nome": "Neto Moura",
+      "clube": "MIR",
+      "preco": 4.4,
+      "exp_score": 2.3143,
+      "atleta_id": 87742
     },
     {
       "rodada": 37,
@@ -383,7 +383,7 @@
       "nome": "Fernando",
       "clube": "RBB",
       "preco": 6.61,
-      "exp_score": 4.0701,
+      "exp_score": 4.0448,
       "atleta_id": 100695
     }
   ],
@@ -396,7 +396,7 @@
       "nome": "Gabriel Batista",
       "clube": "BOT",
       "preco": 6.45,
-      "exp_score": 3.7534,
+      "exp_score": 3.7633,
       "atleta_id": 98333
     },
     {
@@ -407,7 +407,7 @@
       "nome": "Angileri",
       "clube": "COR",
       "preco": 7.01,
-      "exp_score": 5.731,
+      "exp_score": 5.7455,
       "atleta_id": 98720
     },
     {
@@ -418,7 +418,7 @@
       "nome": "Aguirre",
       "clube": "INT",
       "preco": 6.01,
-      "exp_score": 5.0263,
+      "exp_score": 5.0384,
       "atleta_id": 110510
     },
     {
@@ -429,7 +429,7 @@
       "nome": "Thiago Santos",
       "clube": "CFC",
       "preco": 5.53,
-      "exp_score": 3.0176,
+      "exp_score": 2.837,
       "atleta_id": 78855
     },
     {
@@ -440,7 +440,7 @@
       "nome": "Wallace",
       "clube": "GRE",
       "preco": 8.85,
-      "exp_score": 5.4051,
+      "exp_score": 5.4652,
       "atleta_id": 130307
     },
     {
@@ -451,19 +451,8 @@
       "nome": "Gustavo Henrique",
       "clube": "SAN",
       "preco": 5.41,
-      "exp_score": 3.5978,
+      "exp_score": 3.5834,
       "atleta_id": 141776
-    },
-    {
-      "rodada": 37,
-      "tipo": "ECONOMICO",
-      "status": "TITULAR",
-      "pos": "MEI",
-      "nome": "Bernard",
-      "clube": "CAM",
-      "preco": 5.2,
-      "exp_score": 3.4305,
-      "atleta_id": 72460
     },
     {
       "rodada": 37,
@@ -473,8 +462,19 @@
       "nome": "Rodrigo Nestor",
       "clube": "BAH",
       "preco": 6.07,
-      "exp_score": 3.8683,
+      "exp_score": 3.987,
       "atleta_id": 106822
+    },
+    {
+      "rodada": 37,
+      "tipo": "ECONOMICO",
+      "status": "TITULAR",
+      "pos": "MEI",
+      "nome": "Bernard",
+      "clube": "CAM",
+      "preco": 5.2,
+      "exp_score": 3.419,
+      "atleta_id": 72460
     },
     {
       "rodada": 37,
@@ -484,8 +484,19 @@
       "nome": "Tarzia",
       "clube": "VIT",
       "preco": 6.71,
-      "exp_score": 4.6947,
+      "exp_score": 4.6672,
       "atleta_id": 143153
+    },
+    {
+      "rodada": 37,
+      "tipo": "ECONOMICO",
+      "status": "TITULAR",
+      "pos": "ATA",
+      "nome": "Samuel Lino",
+      "clube": "FLA",
+      "preco": 14.72,
+      "exp_score": 10.7648,
+      "atleta_id": 98873
     },
     {
       "rodada": 37,
@@ -495,19 +506,8 @@
       "nome": "Leozinho",
       "clube": "CAP",
       "preco": 7.89,
-      "exp_score": 4.6347,
+      "exp_score": 4.6083,
       "atleta_id": 123101
-    },
-    {
-      "rodada": 37,
-      "tipo": "ECONOMICO",
-      "status": "TITULAR",
-      "pos": "ATA",
-      "nome": "Vitinho",
-      "clube": "INT",
-      "preco": 9.61,
-      "exp_score": 5.6441,
-      "atleta_id": 101960
     },
     {
       "rodada": 37,
@@ -517,7 +517,7 @@
       "nome": "Rafael Lacerda",
       "clube": "VIT",
       "preco": 9.16,
-      "exp_score": 5.1688,
+      "exp_score": 5.1384,
       "atleta_id": 106907
     }
   ],
@@ -530,7 +530,7 @@
       "nome": "Diógenes",
       "clube": "SAN",
       "preco": 5.04,
-      "exp_score": 2.5679,
+      "exp_score": 2.6027,
       "atleta_id": 113690
     },
     {
@@ -541,7 +541,7 @@
       "nome": "Ryan Augusto",
       "clube": "RBB",
       "preco": 5.48,
-      "exp_score": 3.2797,
+      "exp_score": 3.2881,
       "atleta_id": 148125
     },
     {
@@ -552,7 +552,7 @@
       "nome": "Luan Peres",
       "clube": "SAN",
       "preco": 5.28,
-      "exp_score": 3.4773,
+      "exp_score": 3.5243,
       "atleta_id": 84847
     },
     {
@@ -560,11 +560,11 @@
       "tipo": "ECONOMICO",
       "status": "RESERVA",
       "pos": "MEI",
-      "nome": "Zé Vitor",
-      "clube": "VIT",
-      "preco": 5.18,
-      "exp_score": 3.0535,
-      "atleta_id": 107256
+      "nome": "Neto Moura",
+      "clube": "MIR",
+      "preco": 4.4,
+      "exp_score": 2.3143,
+      "atleta_id": 87742
     },
     {
       "rodada": 37,
@@ -574,13 +574,13 @@
       "nome": "Fernando",
       "clube": "RBB",
       "preco": 6.61,
-      "exp_score": 4.0701,
+      "exp_score": 4.0448,
       "atleta_id": 100695
     }
   ],
-  "capitao": "Angileri",
+  "capitao": "Samuel Lino",
   "formacao": "4-3-3",
-  "evento_programado": "ATUALIZACAO_20H",
+  "evento_programado": "PRE_FECHAMENTO_TIMES",
   "blocos_topo": [],
   "pipeline_visual": "times_top5_aprovados_v2_2026_09_21_formacao_dinamica"
 }

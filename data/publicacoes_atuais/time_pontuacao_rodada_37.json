@@ -5,7 +5,7 @@
   "ano": 2026,
   "rodada": 37,
   "tipo": "PONTUACAO",
-  "atualizado_em": "2026-11-27T20:19:51.838Z",
+  "atualizado_em": "2026-11-28T19:49:53.395Z",
   "dados": [
     {
       "rodada": 37,
@@ -15,7 +15,7 @@
       "nome": "Weverton",
       "clube": "GRE",
       "preco": 10.19,
-      "exp_score": 5.4393,
+      "exp_score": 5.4999,
       "atleta_id": 71631
     },
     {
@@ -26,7 +26,7 @@
       "nome": "Matheus Bidu",
       "clube": "COR",
       "preco": 12.56,
-      "exp_score": 8.9763,
+      "exp_score": 8.999,
       "atleta_id": 105531
     },
     {
@@ -37,7 +37,7 @@
       "nome": "Matheuzinho",
       "clube": "COR",
       "preco": 11.07,
-      "exp_score": 6.7163,
+      "exp_score": 6.7333,
       "atleta_id": 101727
     },
     {
@@ -48,7 +48,7 @@
       "nome": "Gustavo Henrique",
       "clube": "COR",
       "preco": 9.05,
-      "exp_score": 5.6679,
+      "exp_score": 5.6822,
       "atleta_id": 78248
     },
     {
@@ -59,7 +59,7 @@
       "nome": "Wallace",
       "clube": "GRE",
       "preco": 8.85,
-      "exp_score": 5.4051,
+      "exp_score": 5.4652,
       "atleta_id": 130307
     },
     {
@@ -70,7 +70,7 @@
       "nome": "Neymar",
       "clube": "SAN",
       "preco": 18.46,
-      "exp_score": 6.0833,
+      "exp_score": 6.059,
       "atleta_id": 63007
     },
     {
@@ -81,7 +81,7 @@
       "nome": "Danilo",
       "clube": "BOT",
       "preco": 12.79,
-      "exp_score": 5.1504,
+      "exp_score": 5.1129,
       "atleta_id": 107231
     },
     {
@@ -92,8 +92,19 @@
       "nome": "Baralhas",
       "clube": "VIT",
       "preco": 10.42,
-      "exp_score": 5.0101,
+      "exp_score": 4.9806,
       "atleta_id": 99440
+    },
+    {
+      "rodada": 37,
+      "tipo": "PONTUACAO",
+      "status": "TITULAR",
+      "pos": "ATA",
+      "nome": "Samuel Lino",
+      "clube": "FLA",
+      "preco": 14.72,
+      "exp_score": 10.7648,
+      "atleta_id": 98873
     },
     {
       "rodada": 37,
@@ -103,7 +114,7 @@
       "nome": "Pedro",
       "clube": "FLA",
       "preco": 15.02,
-      "exp_score": 7.8593,
+      "exp_score": 7.8147,
       "atleta_id": 94583
     },
     {
@@ -114,19 +125,8 @@
       "nome": "Renê",
       "clube": "VIT",
       "preco": 11.35,
-      "exp_score": 7.7216,
+      "exp_score": 7.6763,
       "atleta_id": 130209
-    },
-    {
-      "rodada": 37,
-      "tipo": "PONTUACAO",
-      "status": "TITULAR",
-      "pos": "ATA",
-      "nome": "Kaio César",
-      "clube": "COR",
-      "preco": 13.66,
-      "exp_score": 7.5717,
-      "atleta_id": 118844
     },
     {
       "rodada": 37,
@@ -136,7 +136,7 @@
       "nome": "Leonardo Jardim",
       "clube": "FLA",
       "preco": 13.09,
-      "exp_score": 6.6043,
+      "exp_score": 6.5668,
       "atleta_id": 88963
     },
     {
@@ -147,7 +147,7 @@
       "nome": "Ronaldo",
       "clube": "BAH",
       "preco": 8.76,
-      "exp_score": 4.977,
+      "exp_score": 5.0434,
       "atleta_id": 91101
     },
     {
@@ -158,7 +158,7 @@
       "nome": "Angileri",
       "clube": "COR",
       "preco": 7.01,
-      "exp_score": 5.731,
+      "exp_score": 5.7455,
       "atleta_id": 98720
     },
     {
@@ -169,7 +169,7 @@
       "nome": "Juninho",
       "clube": "INT",
       "preco": 5.91,
-      "exp_score": 4.7776,
+      "exp_score": 4.789,
       "atleta_id": 92182
     },
     {
@@ -180,7 +180,7 @@
       "nome": "Bruno Gomes",
       "clube": "INT",
       "preco": 6.62,
-      "exp_score": 4.2604,
+      "exp_score": 4.2264,
       "atleta_id": 106202
     },
     {
@@ -191,7 +191,7 @@
       "nome": "Cuello",
       "clube": "CAM",
       "preco": 8.97,
-      "exp_score": 5.6495,
+      "exp_score": 5.6306,
       "atleta_id": 98909
     }
   ],
@@ -207,7 +207,7 @@
       "nome": "Weverton",
       "clube": "GRE",
       "preco": 10.19,
-      "exp_score": 5.4393,
+      "exp_score": 5.4999,
       "atleta_id": 71631
     },
     {
@@ -218,7 +218,7 @@
       "nome": "Matheus Bidu",
       "clube": "COR",
       "preco": 12.56,
-      "exp_score": 8.9763,
+      "exp_score": 8.999,
       "atleta_id": 105531
     },
     {
@@ -229,7 +229,7 @@
       "nome": "Matheuzinho",
       "clube": "COR",
       "preco": 11.07,
-      "exp_score": 6.7163,
+      "exp_score": 6.7333,
       "atleta_id": 101727
     },
     {
@@ -240,7 +240,7 @@
       "nome": "Gustavo Henrique",
       "clube": "COR",
       "preco": 9.05,
-      "exp_score": 5.6679,
+      "exp_score": 5.6822,
       "atleta_id": 78248
     },
     {
@@ -251,7 +251,7 @@
       "nome": "Wallace",
       "clube": "GRE",
       "preco": 8.85,
-      "exp_score": 5.4051,
+      "exp_score": 5.4652,
       "atleta_id": 130307
     },
     {
@@ -262,7 +262,7 @@
       "nome": "Neymar",
       "clube": "SAN",
       "preco": 18.46,
-      "exp_score": 6.0833,
+      "exp_score": 6.059,
       "atleta_id": 63007
     },
     {
@@ -273,7 +273,7 @@
       "nome": "Danilo",
       "clube": "BOT",
       "preco": 12.79,
-      "exp_score": 5.1504,
+      "exp_score": 5.1129,
       "atleta_id": 107231
     },
     {
@@ -284,8 +284,19 @@
       "nome": "Baralhas",
       "clube": "VIT",
       "preco": 10.42,
-      "exp_score": 5.0101,
+      "exp_score": 4.9806,
       "atleta_id": 99440
+    },
+    {
+      "rodada": 37,
+      "tipo": "PONTUACAO",
+      "status": "TITULAR",
+      "pos": "ATA",
+      "nome": "Samuel Lino",
+      "clube": "FLA",
+      "preco": 14.72,
+      "exp_score": 10.7648,
+      "atleta_id": 98873
     },
     {
       "rodada": 37,
@@ -295,7 +306,7 @@
       "nome": "Pedro",
       "clube": "FLA",
       "preco": 15.02,
-      "exp_score": 7.8593,
+      "exp_score": 7.8147,
       "atleta_id": 94583
     },
     {
@@ -306,19 +317,8 @@
       "nome": "Renê",
       "clube": "VIT",
       "preco": 11.35,
-      "exp_score": 7.7216,
+      "exp_score": 7.6763,
       "atleta_id": 130209
-    },
-    {
-      "rodada": 37,
-      "tipo": "PONTUACAO",
-      "status": "TITULAR",
-      "pos": "ATA",
-      "nome": "Kaio César",
-      "clube": "COR",
-      "preco": 13.66,
-      "exp_score": 7.5717,
-      "atleta_id": 118844
     },
     {
       "rodada": 37,
@@ -328,7 +328,7 @@
       "nome": "Leonardo Jardim",
       "clube": "FLA",
       "preco": 13.09,
-      "exp_score": 6.6043,
+      "exp_score": 6.5668,
       "atleta_id": 88963
     },
     {
@@ -339,7 +339,7 @@
       "nome": "Ronaldo",
       "clube": "BAH",
       "preco": 8.76,
-      "exp_score": 4.977,
+      "exp_score": 5.0434,
       "atleta_id": 91101
     },
     {
@@ -350,7 +350,7 @@
       "nome": "Angileri",
       "clube": "COR",
       "preco": 7.01,
-      "exp_score": 5.731,
+      "exp_score": 5.7455,
       "atleta_id": 98720
     },
     {
@@ -361,7 +361,7 @@
       "nome": "Juninho",
       "clube": "INT",
       "preco": 5.91,
-      "exp_score": 4.7776,
+      "exp_score": 4.789,
       "atleta_id": 92182
     },
     {
@@ -372,7 +372,7 @@
       "nome": "Bruno Gomes",
       "clube": "INT",
       "preco": 6.62,
-      "exp_score": 4.2604,
+      "exp_score": 4.2264,
       "atleta_id": 106202
     },
     {
@@ -383,7 +383,7 @@
       "nome": "Cuello",
       "clube": "CAM",
       "preco": 8.97,
-      "exp_score": 5.6495,
+      "exp_score": 5.6306,
       "atleta_id": 98909
     }
   ],
@@ -396,7 +396,7 @@
       "nome": "Weverton",
       "clube": "GRE",
       "preco": 10.19,
-      "exp_score": 5.4393,
+      "exp_score": 5.4999,
       "atleta_id": 71631
     },
     {
@@ -407,7 +407,7 @@
       "nome": "Matheus Bidu",
       "clube": "COR",
       "preco": 12.56,
-      "exp_score": 8.9763,
+      "exp_score": 8.999,
       "atleta_id": 105531
     },
     {
@@ -418,7 +418,7 @@
       "nome": "Matheuzinho",
       "clube": "COR",
       "preco": 11.07,
-      "exp_score": 6.7163,
+      "exp_score": 6.7333,
       "atleta_id": 101727
     },
     {
@@ -429,7 +429,7 @@
       "nome": "Gustavo Henrique",
       "clube": "COR",
       "preco": 9.05,
-      "exp_score": 5.6679,
+      "exp_score": 5.6822,
       "atleta_id": 78248
     },
     {
@@ -440,7 +440,7 @@
       "nome": "Wallace",
       "clube": "GRE",
       "preco": 8.85,
-      "exp_score": 5.4051,
+      "exp_score": 5.4652,
       "atleta_id": 130307
     },
     {
@@ -451,7 +451,7 @@
       "nome": "Neymar",
       "clube": "SAN",
       "preco": 18.46,
-      "exp_score": 6.0833,
+      "exp_score": 6.059,
       "atleta_id": 63007
     },
     {
@@ -462,7 +462,7 @@
       "nome": "Danilo",
       "clube": "BOT",
       "preco": 12.79,
-      "exp_score": 5.1504,
+      "exp_score": 5.1129,
       "atleta_id": 107231
     },
     {
@@ -473,8 +473,19 @@
       "nome": "Baralhas",
       "clube": "VIT",
       "preco": 10.42,
-      "exp_score": 5.0101,
+      "exp_score": 4.9806,
       "atleta_id": 99440
+    },
+    {
+      "rodada": 37,
+      "tipo": "PONTUACAO",
+      "status": "TITULAR",
+      "pos": "ATA",
+      "nome": "Samuel Lino",
+      "clube": "FLA",
+      "preco": 14.72,
+      "exp_score": 10.7648,
+      "atleta_id": 98873
     },
     {
       "rodada": 37,
@@ -484,7 +495,7 @@
       "nome": "Pedro",
       "clube": "FLA",
       "preco": 15.02,
-      "exp_score": 7.8593,
+      "exp_score": 7.8147,
       "atleta_id": 94583
     },
     {
@@ -495,19 +506,8 @@
       "nome": "Renê",
       "clube": "VIT",
       "preco": 11.35,
-      "exp_score": 7.7216,
+      "exp_score": 7.6763,
       "atleta_id": 130209
-    },
-    {
-      "rodada": 37,
-      "tipo": "PONTUACAO",
-      "status": "TITULAR",
-      "pos": "ATA",
-      "nome": "Kaio César",
-      "clube": "COR",
-      "preco": 13.66,
-      "exp_score": 7.5717,
-      "atleta_id": 118844
     },
     {
       "rodada": 37,
@@ -517,7 +517,7 @@
       "nome": "Leonardo Jardim",
       "clube": "FLA",
       "preco": 13.09,
-      "exp_score": 6.6043,
+      "exp_score": 6.5668,
       "atleta_id": 88963
     }
   ],
@@ -530,7 +530,7 @@
       "nome": "Ronaldo",
       "clube": "BAH",
       "preco": 8.76,
-      "exp_score": 4.977,
+      "exp_score": 5.0434,
       "atleta_id": 91101
     },
     {
@@ -541,7 +541,7 @@
       "nome": "Angileri",
       "clube": "COR",
       "preco": 7.01,
-      "exp_score": 5.731,
+      "exp_score": 5.7455,
       "atleta_id": 98720
     },
     {
@@ -552,7 +552,7 @@
       "nome": "Juninho",
       "clube": "INT",
       "preco": 5.91,
-      "exp_score": 4.7776,
+      "exp_score": 4.789,
       "atleta_id": 92182
     },
     {
@@ -563,7 +563,7 @@
       "nome": "Bruno Gomes",
       "clube": "INT",
       "preco": 6.62,
-      "exp_score": 4.2604,
+      "exp_score": 4.2264,
       "atleta_id": 106202
     },
     {
@@ -574,13 +574,13 @@
       "nome": "Cuello",
       "clube": "CAM",
       "preco": 8.97,
-      "exp_score": 5.6495,
+      "exp_score": 5.6306,
       "atleta_id": 98909
     }
   ],
-  "capitao": "Matheus Bidu",
+  "capitao": "Samuel Lino",
   "formacao": "4-3-3",
-  "evento_programado": "ATUALIZACAO_20H",
+  "evento_programado": "PRE_FECHAMENTO_TIMES",
   "blocos_topo": [],
   "pipeline_visual": "times_top5_aprovados_v2_2026_09_21_formacao_dinamica"
 }
