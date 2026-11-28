@@ -5,7 +5,7 @@
   "ano": 2026,
   "rodada": 37,
   "tipo": "INTERMEDIARIO",
-  "atualizado_em": "2026-11-28T17:49:50.702Z",
+  "atualizado_em": "2026-11-28T17:54:50.644Z",
   "dados": [
     {
       "RODADA": 37,
@@ -15,7 +15,7 @@
       "NOME": "Weverton",
       "CLUBE": "GRE",
       "PRECO": 10.19,
-      "EXP_SCORE": 5.4443,
+      "EXP_SCORE": 5.4759,
       "ATLETA_ID": 71631
     },
     {
@@ -26,7 +26,7 @@
       "NOME": "Matheus Bidu",
       "CLUBE": "COR",
       "PRECO": 12.56,
-      "EXP_SCORE": 8.9813,
+      "EXP_SCORE": 9.0135,
       "ATLETA_ID": 105531
     },
     {
@@ -37,7 +37,7 @@
       "NOME": "Matheuzinho",
       "CLUBE": "COR",
       "PRECO": 11.07,
-      "EXP_SCORE": 6.7201,
+      "EXP_SCORE": 6.7441,
       "ATLETA_ID": 101727
     },
     {
@@ -48,7 +48,7 @@
       "NOME": "Gustavo Henrique",
       "CLUBE": "COR",
       "PRECO": 9.05,
-      "EXP_SCORE": 5.6711,
+      "EXP_SCORE": 5.6914,
       "ATLETA_ID": 78248
     },
     {
@@ -59,8 +59,19 @@
       "NOME": "Wallace",
       "CLUBE": "GRE",
       "PRECO": 8.85,
-      "EXP_SCORE": 5.41,
+      "EXP_SCORE": 5.4414,
       "ATLETA_ID": 130307
+    },
+    {
+      "RODADA": 37,
+      "TIPO": "INTERMEDIARIO",
+      "STATUS": "TITULAR",
+      "POS": "ZAG",
+      "NOME": "Juninho",
+      "CLUBE": "INT",
+      "PRECO": 5.91,
+      "EXP_SCORE": 4.7963,
+      "ATLETA_ID": 92182
     },
     {
       "RODADA": 37,
@@ -100,33 +111,22 @@
       "TIPO": "INTERMEDIARIO",
       "STATUS": "TITULAR",
       "POS": "ATA",
+      "NOME": "Samuel Lino",
+      "CLUBE": "FLA",
+      "PRECO": 14.72,
+      "EXP_SCORE": 10.7737,
+      "ATLETA_ID": 98873
+    },
+    {
+      "RODADA": 37,
+      "TIPO": "INTERMEDIARIO",
+      "STATUS": "TITULAR",
+      "POS": "ATA",
       "NOME": "Pedro",
       "CLUBE": "FLA",
       "PRECO": 15.02,
       "EXP_SCORE": 7.8212,
       "ATLETA_ID": 94583
-    },
-    {
-      "RODADA": 37,
-      "TIPO": "INTERMEDIARIO",
-      "STATUS": "TITULAR",
-      "POS": "ATA",
-      "NOME": "Renê",
-      "CLUBE": "VIT",
-      "PRECO": 11.35,
-      "EXP_SCORE": 7.6829,
-      "ATLETA_ID": 130209
-    },
-    {
-      "RODADA": 37,
-      "TIPO": "INTERMEDIARIO",
-      "STATUS": "TITULAR",
-      "POS": "ATA",
-      "NOME": "Cuello",
-      "CLUBE": "CAM",
-      "PRECO": 8.97,
-      "EXP_SCORE": 5.6093,
-      "ATLETA_ID": 98909
     },
     {
       "RODADA": 37,
@@ -147,7 +147,7 @@
       "NOME": "Ronaldo",
       "CLUBE": "BAH",
       "PRECO": 8.76,
-      "EXP_SCORE": 5.0329,
+      "EXP_SCORE": 5.052,
       "ATLETA_ID": 91101
     },
     {
@@ -158,7 +158,7 @@
       "NOME": "Angileri",
       "CLUBE": "COR",
       "PRECO": 7.01,
-      "EXP_SCORE": 5.7342,
+      "EXP_SCORE": 5.7547,
       "ATLETA_ID": 98720
     },
     {
@@ -166,11 +166,11 @@
       "TIPO": "INTERMEDIARIO",
       "STATUS": "RESERVA",
       "POS": "ZAG",
-      "NOME": "Juninho",
-      "CLUBE": "INT",
-      "PRECO": 5.91,
-      "EXP_SCORE": 4.7801,
-      "ATLETA_ID": 92182
+      "NOME": "Luan Peres",
+      "CLUBE": "SAN",
+      "PRECO": 5.28,
+      "EXP_SCORE": 3.5322,
+      "ATLETA_ID": 84847
     },
     {
       "RODADA": 37,
@@ -188,11 +188,11 @@
       "TIPO": "INTERMEDIARIO",
       "STATUS": "RESERVA",
       "POS": "ATA",
-      "NOME": "Erick",
+      "NOME": "Renê",
       "CLUBE": "VIT",
-      "PRECO": 8.66,
-      "EXP_SCORE": 5.0917,
-      "ATLETA_ID": 97810
+      "PRECO": 11.35,
+      "EXP_SCORE": 7.6829,
+      "ATLETA_ID": 130209
     }
   ]
 }
