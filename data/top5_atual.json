@@ -4,7 +4,7 @@
   "tipo_publicacao": "top5",
   "ano": 2026,
   "rodada": 38,
-  "atualizado_em": "2026-11-30T13:35:10.517Z",
+  "atualizado_em": "2026-11-30T13:40:23.843Z",
   "dados": [
     {
       "RODADA": 38,
@@ -12,7 +12,7 @@
       "NOME": "Weverton",
       "CLUBE": "GRE",
       "PRECO": 8.03,
-      "EXP_SCORE": 6.8999,
+      "EXP_SCORE": 6.3674,
       "FACTOR": 1.1616815910249874,
       "ATLETA_ID": 71631
     },
@@ -22,7 +22,7 @@
       "NOME": "Ronaldo",
       "CLUBE": "BAH",
       "PRECO": 9.17,
-      "EXP_SCORE": 6.1062,
+      "EXP_SCORE": 5.6349,
       "FACTOR": 1.1449449246610273,
       "ATLETA_ID": 91101
     },
@@ -32,7 +32,7 @@
       "NOME": "Tiago Volpi",
       "CLUBE": "RBB",
       "PRECO": 9.29,
-      "EXP_SCORE": 4.7104,
+      "EXP_SCORE": 4.3469,
       "FACTOR": 1.12,
       "ATLETA_ID": 72018
     },
@@ -42,19 +42,39 @@
       "NOME": "Rossi",
       "CLUBE": "FLA",
       "PRECO": 8.58,
-      "EXP_SCORE": 4.3474,
+      "EXP_SCORE": 4.0119,
       "FACTOR": 1.1637671023310725,
       "ATLETA_ID": 99552
     },
     {
       "RODADA": 38,
       "POS": "GOL",
-      "NOME": "Hugo Souza",
-      "CLUBE": "COR",
-      "PRECO": 8.52,
-      "EXP_SCORE": 3.7293,
-      "FACTOR": 0.94,
-      "ATLETA_ID": 101574
+      "NOME": "Pedro Morisco",
+      "CLUBE": "CFC",
+      "PRECO": 8.68,
+      "EXP_SCORE": 3.7646,
+      "FACTOR": 0.9599063072377105,
+      "ATLETA_ID": 125803
+    },
+    {
+      "RODADA": 38,
+      "POS": "LAT",
+      "NOME": "Cuiabano",
+      "CLUBE": "VAS",
+      "PRECO": 13,
+      "EXP_SCORE": 6.6761,
+      "FACTOR": 1.0709005106424596,
+      "ATLETA_ID": 116065
+    },
+    {
+      "RODADA": 38,
+      "POS": "LAT",
+      "NOME": "Luciano Juba",
+      "CLUBE": "BAH",
+      "PRECO": 10.74,
+      "EXP_SCORE": 6.0752,
+      "FACTOR": 1.1449449246610273,
+      "ATLETA_ID": 107093
     },
     {
       "RODADA": 38,
@@ -62,7 +82,7 @@
       "NOME": "Matheus Bidu",
       "CLUBE": "COR",
       "PRECO": 11.96,
-      "EXP_SCORE": 7.2447,
+      "EXP_SCORE": 5.7567,
       "FACTOR": 0.94,
       "ATLETA_ID": 105531
     },
@@ -72,29 +92,9 @@
       "NOME": "Marlon",
       "CLUBE": "GRE",
       "PRECO": 9.52,
-      "EXP_SCORE": 6.9444,
+      "EXP_SCORE": 5.5181,
       "FACTOR": 1.1616815910249874,
       "ATLETA_ID": 91706
-    },
-    {
-      "RODADA": 38,
-      "POS": "LAT",
-      "NOME": "Luciano Juba",
-      "CLUBE": "BAH",
-      "PRECO": 10.74,
-      "EXP_SCORE": 6.6483,
-      "FACTOR": 1.1449449246610273,
-      "ATLETA_ID": 107093
-    },
-    {
-      "RODADA": 38,
-      "POS": "LAT",
-      "NOME": "Cuiabano",
-      "CLUBE": "VAS",
-      "PRECO": 13,
-      "EXP_SCORE": 6.5753,
-      "FACTOR": 1.0709005106424596,
-      "ATLETA_ID": 116065
     },
     {
       "RODADA": 38,
@@ -102,7 +102,7 @@
       "NOME": "Juninho Capixaba",
       "CLUBE": "RBB",
       "PRECO": 11.63,
-      "EXP_SCORE": 5.8296,
+      "EXP_SCORE": 5.327,
       "FACTOR": 1.12,
       "ATLETA_ID": 94968
     },
@@ -112,7 +112,7 @@
       "NOME": "Wallace",
       "CLUBE": "GRE",
       "PRECO": 6.96,
-      "EXP_SCORE": 6.5541,
+      "EXP_SCORE": 4.8603,
       "FACTOR": 1.1616815910249874,
       "ATLETA_ID": 130307
     },
@@ -122,9 +122,19 @@
       "NOME": "Balbuena",
       "CLUBE": "GRE",
       "PRECO": 6.86,
-      "EXP_SCORE": 5.1392,
+      "EXP_SCORE": 3.8111,
       "FACTOR": 1.1616815910249874,
       "ATLETA_ID": 87887
+    },
+    {
+      "RODADA": 38,
+      "POS": "ZAG",
+      "NOME": "Juninho",
+      "CLUBE": "INT",
+      "PRECO": 7.46,
+      "EXP_SCORE": 3.6123,
+      "FACTOR": 0.94,
+      "ATLETA_ID": 92182
     },
     {
       "RODADA": 38,
@@ -132,7 +142,7 @@
       "NOME": "Gustavo Henrique",
       "CLUBE": "COR",
       "PRECO": 8.54,
-      "EXP_SCORE": 4.6096,
+      "EXP_SCORE": 3.4184,
       "FACTOR": 0.94,
       "ATLETA_ID": 78248
     },
@@ -142,19 +152,9 @@
       "NOME": "Léo Ortiz",
       "CLUBE": "FLA",
       "PRECO": 8.09,
-      "EXP_SCORE": 4.3144,
+      "EXP_SCORE": 3.3114,
       "FACTOR": 1.1637671023310725,
       "ATLETA_ID": 97867
-    },
-    {
-      "RODADA": 38,
-      "POS": "ZAG",
-      "NOME": "Juninho",
-      "CLUBE": "INT",
-      "PRECO": 7.46,
-      "EXP_SCORE": 4.2358,
-      "FACTOR": 0.94,
-      "ATLETA_ID": 92182
     },
     {
       "RODADA": 38,
@@ -162,7 +162,7 @@
       "NOME": "Neymar",
       "CLUBE": "SAN",
       "PRECO": 20.73,
-      "EXP_SCORE": 7.4968,
+      "EXP_SCORE": 8.5353,
       "FACTOR": 1.072637155329395,
       "ATLETA_ID": 63007
     },
@@ -172,7 +172,7 @@
       "NOME": "Carrascal",
       "CLUBE": "FLA",
       "PRECO": 11.55,
-      "EXP_SCORE": 6.1027,
+      "EXP_SCORE": 6.948,
       "FACTOR": 1.1516877459520467,
       "ATLETA_ID": 105436
     },
@@ -182,29 +182,29 @@
       "NOME": "Lucas Paquetá",
       "CLUBE": "FLA",
       "PRECO": 13.8,
-      "EXP_SCORE": 5.5658,
+      "EXP_SCORE": 6.3368,
       "FACTOR": 1.1516877459520467,
       "ATLETA_ID": 94930
     },
     {
       "RODADA": 38,
       "POS": "MEI",
-      "NOME": "Arrascaeta",
-      "CLUBE": "FLA",
-      "PRECO": 12.47,
-      "EXP_SCORE": 4.7184,
-      "FACTOR": 1.1516877459520467,
-      "ATLETA_ID": 87863
+      "NOME": "Baralhas",
+      "CLUBE": "VIT",
+      "PRECO": 10.96,
+      "EXP_SCORE": 5.8954,
+      "FACTOR": 0.9176498453432704,
+      "ATLETA_ID": 99440
     },
     {
       "RODADA": 38,
       "POS": "MEI",
-      "NOME": "Danilo",
-      "CLUBE": "BOT",
-      "PRECO": 13.01,
-      "EXP_SCORE": 4.6669,
-      "FACTOR": 0.9833040503457611,
-      "ATLETA_ID": 107231
+      "NOME": "Lescano",
+      "CLUBE": "VAS",
+      "PRECO": 11.23,
+      "EXP_SCORE": 5.7312,
+      "FACTOR": 1.0737861464721663,
+      "ATLETA_ID": 124552
     },
     {
       "RODADA": 38,
@@ -222,9 +222,19 @@
       "NOME": "Pedro",
       "CLUBE": "FLA",
       "PRECO": 16.48,
-      "EXP_SCORE": 9.3858,
+      "EXP_SCORE": 10.7936,
       "FACTOR": 1.1516877459520467,
       "ATLETA_ID": 94583
+    },
+    {
+      "RODADA": 38,
+      "POS": "ATA",
+      "NOME": "Renê",
+      "CLUBE": "VIT",
+      "PRECO": 11.63,
+      "EXP_SCORE": 7.7592,
+      "FACTOR": 0.9176498453432704,
+      "ATLETA_ID": 130209
     },
     {
       "RODADA": 38,
@@ -235,16 +245,6 @@
       "EXP_SCORE": 7.0181,
       "FACTOR": 0.95,
       "ATLETA_ID": 118844
-    },
-    {
-      "RODADA": 38,
-      "POS": "ATA",
-      "NOME": "Renê",
-      "CLUBE": "VIT",
-      "PRECO": 11.63,
-      "EXP_SCORE": 6.7471,
-      "FACTOR": 0.9176498453432704,
-      "ATLETA_ID": 130209
     },
     {
       "RODADA": 38,
@@ -262,7 +262,7 @@
       "NOME": "Leonardo Jardim",
       "CLUBE": "FLA",
       "PRECO": 13.02,
-      "EXP_SCORE": 7.3427,
+      "EXP_SCORE": 7.185,
       "FACTOR": 1.119696419675601,
       "ATLETA_ID": 88963
     },
@@ -272,7 +272,7 @@
       "NOME": "Abel Ferreira",
       "CLUBE": "PAL",
       "PRECO": 11.95,
-      "EXP_SCORE": 6.9533,
+      "EXP_SCORE": 6.1236,
       "FACTOR": 1.0887374916620463,
       "ATLETA_ID": 110506
     },
@@ -282,9 +282,19 @@
       "NOME": "Renato Gaúcho",
       "CLUBE": "GRE",
       "PRECO": 9.69,
-      "EXP_SCORE": 5.9757,
+      "EXP_SCORE": 5.8474,
       "FACTOR": 1.0726005493902389,
       "ATLETA_ID": 41929
+    },
+    {
+      "RODADA": 38,
+      "POS": "TEC",
+      "NOME": "Odair Hellmann",
+      "CLUBE": "CAP",
+      "PRECO": 8.82,
+      "EXP_SCORE": 5.1789,
+      "FACTOR": 1.05,
+      "ATLETA_ID": 92273
     },
     {
       "RODADA": 38,
@@ -292,19 +302,9 @@
       "NOME": "Rogério Ceni",
       "CLUBE": "BAH",
       "PRECO": 10.44,
-      "EXP_SCORE": 5.2696,
+      "EXP_SCORE": 5.1564,
       "FACTOR": 1.0473099776810215,
       "ATLETA_ID": 97341
-    },
-    {
-      "RODADA": 38,
-      "POS": "TEC",
-      "NOME": "Pedro Emanuel",
-      "CLUBE": "VAS",
-      "PRECO": 11.09,
-      "EXP_SCORE": 5.2036,
-      "FACTOR": 1.043958753514606,
-      "ATLETA_ID": 128177
     }
   ]
 }
