@@ -2,7 +2,7 @@ name: Publicar Mitou na Rodada
 
 on:
   schedule:
-    - cron: '17 * * * *'
+    - cron: '*/10 * * * *'
   workflow_run:
     workflows:
       - Publicar Desempenho da Rodada Anterior
@@ -78,7 +78,7 @@ jobs:
             echo 'retroativo=true' >> "$GITHUB_OUTPUT"
             echo 'rodada=0' >> "$GITHUB_OUTPUT"
           else
-            echo 'retroativo=false' >> "$GITHUB_OUTPUT"
+            echo 'retroativo=true' >> "$GITHUB_OUTPUT"
             echo 'rodada=0' >> "$GITHUB_OUTPUT"
           fi
 
