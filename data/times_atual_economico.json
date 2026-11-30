@@ -5,29 +5,18 @@
   "ano": 2026,
   "rodada": 38,
   "tipo": "ECONOMICO",
-  "atualizado_em": "2026-11-30T13:34:48.012Z",
+  "atualizado_em": "2026-11-30T13:39:54.392Z",
   "dados": [
     {
       "RODADA": 38,
       "TIPO": "ECONOMICO",
       "STATUS": "TITULAR",
       "POS": "GOL",
-      "NOME": "Ronaldo",
-      "CLUBE": "BAH",
-      "PRECO": 9.17,
-      "EXP_SCORE": 6.1062,
-      "ATLETA_ID": 91101
-    },
-    {
-      "RODADA": 38,
-      "TIPO": "ECONOMICO",
-      "STATUS": "TITULAR",
-      "POS": "LAT",
-      "NOME": "Arthur",
-      "CLUBE": "PAL",
-      "PRECO": 5.01,
-      "EXP_SCORE": 4.8533,
-      "ATLETA_ID": 145404
+      "NOME": "Diógenes",
+      "CLUBE": "SAN",
+      "PRECO": 5.23,
+      "EXP_SCORE": 3.4226,
+      "ATLETA_ID": 113690
     },
     {
       "RODADA": 38,
@@ -37,8 +26,19 @@
       "NOME": "Matheus Bahia",
       "CLUBE": "INT",
       "PRECO": 9.41,
-      "EXP_SCORE": 5.0516,
+      "EXP_SCORE": 4.6161,
       "ATLETA_ID": 97899
+    },
+    {
+      "RODADA": 38,
+      "TIPO": "ECONOMICO",
+      "STATUS": "TITULAR",
+      "POS": "LAT",
+      "NOME": "Aguirre",
+      "CLUBE": "INT",
+      "PRECO": 7.94,
+      "EXP_SCORE": 4.1616,
+      "ATLETA_ID": 110510
     },
     {
       "RODADA": 38,
@@ -48,7 +48,7 @@
       "NOME": "Juninho",
       "CLUBE": "INT",
       "PRECO": 7.46,
-      "EXP_SCORE": 4.2358,
+      "EXP_SCORE": 3.6123,
       "ATLETA_ID": 92182
     },
     {
@@ -59,19 +59,8 @@
       "NOME": "Luan Peres",
       "CLUBE": "SAN",
       "PRECO": 5,
-      "EXP_SCORE": 4.189,
+      "EXP_SCORE": 3.1064,
       "ATLETA_ID": 84847
-    },
-    {
-      "RODADA": 38,
-      "TIPO": "ECONOMICO",
-      "STATUS": "TITULAR",
-      "POS": "ZAG",
-      "NOME": "Wallace",
-      "CLUBE": "GRE",
-      "PRECO": 6.96,
-      "EXP_SCORE": 6.5541,
-      "ATLETA_ID": 130307
     },
     {
       "RODADA": 38,
@@ -81,7 +70,7 @@
       "NOME": "Rodrigo Nestor",
       "CLUBE": "BAH",
       "PRECO": 7.78,
-      "EXP_SCORE": 4.1768,
+      "EXP_SCORE": 5.4687,
       "ATLETA_ID": 106822
     },
     {
@@ -92,8 +81,30 @@
       "NOME": "Josué",
       "CLUBE": "CFC",
       "PRECO": 8.1,
-      "EXP_SCORE": 3.6037,
+      "EXP_SCORE": 4.7183,
       "ATLETA_ID": 84626
+    },
+    {
+      "RODADA": 38,
+      "TIPO": "ECONOMICO",
+      "STATUS": "TITULAR",
+      "POS": "MEI",
+      "NOME": "Neymar",
+      "CLUBE": "SAN",
+      "PRECO": 20.73,
+      "EXP_SCORE": 8.5353,
+      "ATLETA_ID": 63007
+    },
+    {
+      "RODADA": 38,
+      "TIPO": "ECONOMICO",
+      "STATUS": "TITULAR",
+      "POS": "MEI",
+      "NOME": "Bruno Gomes",
+      "CLUBE": "INT",
+      "PRECO": 7.74,
+      "EXP_SCORE": 4.5334,
+      "ATLETA_ID": 106202
     },
     {
       "RODADA": 38,
@@ -103,19 +114,8 @@
       "NOME": "Gustavo Henrique",
       "CLUBE": "SAN",
       "PRECO": 4.73,
-      "EXP_SCORE": 3.921,
+      "EXP_SCORE": 4.0178,
       "ATLETA_ID": 141776
-    },
-    {
-      "RODADA": 38,
-      "TIPO": "ECONOMICO",
-      "STATUS": "TITULAR",
-      "POS": "ATA",
-      "NOME": "Pedro",
-      "CLUBE": "FLA",
-      "PRECO": 16.48,
-      "EXP_SCORE": 9.3858,
-      "ATLETA_ID": 94583
     },
     {
       "RODADA": 38,
@@ -136,7 +136,7 @@
       "NOME": "Rafael Guanaes",
       "CLUBE": "MIR",
       "PRECO": 8.03,
-      "EXP_SCORE": 3.4375,
+      "EXP_SCORE": 3.7374,
       "ATLETA_ID": 104027
     },
     {
@@ -144,22 +144,22 @@
       "TIPO": "ECONOMICO",
       "STATUS": "RESERVA",
       "POS": "GOL",
-      "NOME": "Weverton",
-      "CLUBE": "GRE",
-      "PRECO": 8.03,
-      "EXP_SCORE": 6.8999,
-      "ATLETA_ID": 71631
+      "NOME": "Andrew",
+      "CLUBE": "FLA",
+      "PRECO": 4.4,
+      "EXP_SCORE": 0.7438,
+      "ATLETA_ID": 103183
     },
     {
       "RODADA": 38,
       "TIPO": "ECONOMICO",
       "STATUS": "RESERVA",
       "POS": "LAT",
-      "NOME": "Ryan Augusto",
-      "CLUBE": "RBB",
-      "PRECO": 4.43,
-      "EXP_SCORE": 3.5685,
-      "ATLETA_ID": 148125
+      "NOME": "Esquivel",
+      "CLUBE": "CAP",
+      "PRECO": 7.77,
+      "EXP_SCORE": 4.7125,
+      "ATLETA_ID": 110668
     },
     {
       "RODADA": 38,
@@ -169,7 +169,7 @@
       "NOME": "Kauan",
       "CLUBE": "CHA",
       "PRECO": 4.82,
-      "EXP_SCORE": 2.9177,
+      "EXP_SCORE": 2.4882,
       "ATLETA_ID": 130806
     },
     {
@@ -177,22 +177,22 @@
       "TIPO": "ECONOMICO",
       "STATUS": "RESERVA",
       "POS": "MEI",
-      "NOME": "Neto Moura",
-      "CLUBE": "MIR",
-      "PRECO": 3.97,
-      "EXP_SCORE": 2.0023,
-      "ATLETA_ID": 87742
+      "NOME": "Huguinho",
+      "CLUBE": "BOT",
+      "PRECO": 4.29,
+      "EXP_SCORE": 2.1215,
+      "ATLETA_ID": 141400
     },
     {
       "RODADA": 38,
       "TIPO": "ECONOMICO",
       "STATUS": "RESERVA",
       "POS": "ATA",
-      "NOME": "Kaio César",
-      "CLUBE": "COR",
-      "PRECO": 11.33,
-      "EXP_SCORE": 7.0181,
-      "ATLETA_ID": 118844
+      "NOME": "Renê",
+      "CLUBE": "VIT",
+      "PRECO": 11.63,
+      "EXP_SCORE": 7.7592,
+      "ATLETA_ID": 130209
     }
   ]
 }
