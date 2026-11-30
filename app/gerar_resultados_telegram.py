@@ -16,6 +16,8 @@ from render_telegram_cards import RenderOutput, render_publication
 
 
 PLANILHA_ID = os.getenv("PLANILHA_ID", "").strip()
+# A planilha de credenciais pode ser diferente da planilha de dados Cartola.
+TELEGRAM_PLANILHA_ID = os.getenv("TELEGRAM_PLANILHA_ID", "").strip() or PLANILHA_ID
 ABA_TELEGRAM = os.getenv("ABA_TELEGRAM", "Telegram_Cartola").strip()
 CONTA_TELEGRAM = os.getenv("CONTA_TELEGRAM", "DICAS CARTOLA PORTAL SIMONSPORTS").strip()
 PAYLOAD_FILE = os.getenv("PAYLOAD_FILE", "data/payload_dispatch.json").strip()
@@ -64,8 +66,8 @@ def ler_credenciais_telegram_da_planilha() -> Dict[str, str]:
     global _TELEGRAM_CACHE
     if _TELEGRAM_CACHE:
         return _TELEGRAM_CACHE
-    if not PLANILHA_ID:
-        raise RuntimeError("PLANILHA_ID não definido.")
+    if not TELEGRAM_PLANILHA_ID:
+        raise RuntimeError("TELEGRAM_PLANILHA_ID/PLANILHA_ID não definido.")
     if not ABA_TELEGRAM:
         raise RuntimeError("ABA_TELEGRAM não definida.")
 
@@ -73,7 +75,7 @@ def ler_credenciais_telegram_da_planilha() -> Dict[str, str]:
         _obter_servico_sheets()
         .spreadsheets()
         .values()
-        .get(spreadsheetId=PLANILHA_ID, range=f"'{ABA_TELEGRAM}'!A:D")
+        .get(spreadsheetId=TELEGRAM_PLANILHA_ID, range=f"'{ABA_TELEGRAM}'!A:D")
         .execute()
     )
     rows = response.get("values", [])
