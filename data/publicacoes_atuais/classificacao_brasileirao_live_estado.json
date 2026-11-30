@@ -1,145 +1,145 @@
 {
-  "rodada": 36,
+  "rodada": 37,
   "base_signature": [
     {
       "nome": "FLA",
-      "j": 36,
-      "pts": 80,
+      "j": 37,
+      "pts": 81,
       "v": 24,
       "saldo": 43
     },
     {
       "nome": "PAL",
-      "j": 36,
+      "j": 37,
       "pts": 74,
       "v": 21,
-      "saldo": 38
+      "saldo": 35
     },
     {
       "nome": "CRU",
-      "j": 36,
-      "pts": 66,
-      "v": 20,
-      "saldo": 9
+      "j": 37,
+      "pts": 69,
+      "v": 21,
+      "saldo": 10
     },
     {
       "nome": "FLU",
-      "j": 36,
+      "j": 37,
       "pts": 63,
       "v": 18,
-      "saldo": 15
+      "saldo": 14
     },
     {
       "nome": "CAP",
-      "j": 36,
+      "j": 37,
       "pts": 57,
       "v": 16,
-      "saldo": 9
+      "saldo": 6
     },
     {
       "nome": "BAH",
-      "j": 36,
-      "pts": 54,
-      "v": 14,
-      "saldo": 4
-    },
-    {
-      "nome": "CAM",
-      "j": 35,
-      "pts": 51,
-      "v": 14,
-      "saldo": 4
-    },
-    {
-      "nome": "RBB",
-      "j": 36,
-      "pts": 50,
-      "v": 14,
+      "j": 37,
+      "pts": 57,
+      "v": 15,
       "saldo": 5
     },
     {
       "nome": "SAN",
-      "j": 36,
+      "j": 37,
+      "pts": 53,
+      "v": 14,
+      "saldo": 1
+    },
+    {
+      "nome": "CAM",
+      "j": 37,
+      "pts": 52,
+      "v": 14,
+      "saldo": 2
+    },
+    {
+      "nome": "RBB",
+      "j": 37,
       "pts": 50,
+      "v": 14,
+      "saldo": 4
+    },
+    {
+      "nome": "VAS",
+      "j": 37,
+      "pts": 50,
+      "v": 14,
+      "saldo": -3
+    },
+    {
+      "nome": "SAO",
+      "j": 37,
+      "pts": 48,
       "v": 13,
       "saldo": 1
     },
     {
-      "nome": "SAO",
-      "j": 36,
-      "pts": 47,
-      "v": 13,
-      "saldo": 0
-    },
-    {
-      "nome": "VAS",
-      "j": 36,
-      "pts": 47,
-      "v": 13,
-      "saldo": -5
-    },
-    {
       "nome": "CFC",
-      "j": 36,
-      "pts": 45,
+      "j": 37,
+      "pts": 46,
       "v": 12,
       "saldo": -11
     },
     {
       "nome": "VIT",
-      "j": 36,
+      "j": 37,
       "pts": 44,
       "v": 12,
-      "saldo": -12
+      "saldo": -13
+    },
+    {
+      "nome": "COR",
+      "j": 37,
+      "pts": 44,
+      "v": 11,
+      "saldo": 0
+    },
+    {
+      "nome": "MIR",
+      "j": 37,
+      "pts": 44,
+      "v": 11,
+      "saldo": -7
     },
     {
       "nome": "BOT",
-      "j": 36,
-      "pts": 42,
+      "j": 37,
+      "pts": 43,
       "v": 11,
       "saldo": -12
     },
     {
-      "nome": "GRE",
-      "j": 36,
-      "pts": 41,
-      "v": 10,
-      "saldo": -8
-    },
-    {
-      "nome": "MIR",
-      "j": 36,
-      "pts": 41,
-      "v": 10,
-      "saldo": -10
-    },
-    {
-      "nome": "COR",
-      "j": 35,
-      "pts": 40,
-      "v": 10,
-      "saldo": -2
-    },
-    {
       "nome": "INT",
-      "j": 36,
-      "pts": 38,
-      "v": 9,
-      "saldo": -8
+      "j": 37,
+      "pts": 41,
+      "v": 10,
+      "saldo": -7
+    },
+    {
+      "nome": "GRE",
+      "j": 37,
+      "pts": 41,
+      "v": 10,
+      "saldo": -9
     },
     {
       "nome": "REM",
-      "j": 36,
+      "j": 37,
       "pts": 32,
       "v": 7,
-      "saldo": -20
+      "saldo": -22
     },
     {
       "nome": "CHA",
-      "j": 36,
-      "pts": 21,
-      "v": 4,
-      "saldo": -40
+      "j": 37,
+      "pts": 24,
+      "v": 5,
+      "saldo": -37
     }
   ],
   "partidas": {},
@@ -147,33 +147,33 @@
     {
       "nome": "Flamengo",
       "pos": 1,
-      "pts": 80,
+      "pts": 81,
       "v": 24,
       "saldo": 43,
-      "gm": 74
+      "gm": 76
     },
     {
       "nome": "Palmeiras",
       "pos": 2,
       "pts": 74,
       "v": 21,
-      "saldo": 38,
+      "saldo": 35,
       "gm": 64
     },
     {
       "nome": "Cruzeiro",
       "pos": 3,
-      "pts": 66,
-      "v": 20,
-      "saldo": 9,
-      "gm": 59
+      "pts": 69,
+      "v": 21,
+      "saldo": 10,
+      "gm": 60
     },
     {
       "nome": "Fluminense",
       "pos": 4,
       "pts": 63,
       "v": 18,
-      "saldo": 15,
+      "saldo": 14,
       "gm": 57
     },
     {
@@ -181,111 +181,111 @@
       "pos": 5,
       "pts": 57,
       "v": 16,
-      "saldo": 9,
+      "saldo": 6,
       "gm": 56
     },
     {
       "nome": "Bahia",
       "pos": 6,
-      "pts": 54,
-      "v": 14,
-      "saldo": 4,
-      "gm": 50
-    },
-    {
-      "nome": "ATLÉTICO-MG",
-      "pos": 7,
-      "pts": 51,
-      "v": 14,
-      "saldo": 4,
-      "gm": 44
-    },
-    {
-      "nome": "RB Bragantino",
-      "pos": 8,
-      "pts": 50,
-      "v": 14,
+      "pts": 57,
+      "v": 15,
       "saldo": 5,
-      "gm": 46
+      "gm": 52
     },
     {
       "nome": "Santos",
+      "pos": 7,
+      "pts": 53,
+      "v": 14,
+      "saldo": 1,
+      "gm": 54
+    },
+    {
+      "nome": "ATLÉTICO-MG",
+      "pos": 8,
+      "pts": 52,
+      "v": 14,
+      "saldo": 2,
+      "gm": 45
+    },
+    {
+      "nome": "RB Bragantino",
       "pos": 9,
       "pts": 50,
-      "v": 13,
-      "saldo": 1,
-      "gm": 51
+      "v": 14,
+      "saldo": 4,
+      "gm": 46
     },
     {
       "nome": "Vasco",
       "pos": 10,
-      "pts": 47,
-      "v": 13,
-      "saldo": -5,
-      "gm": 47
+      "pts": 50,
+      "v": 14,
+      "saldo": -3,
+      "gm": 49
     },
     {
       "nome": "SÃO PAULO",
       "pos": 11,
-      "pts": 45,
-      "v": 12,
-      "saldo": -1,
-      "gm": 40
+      "pts": 48,
+      "v": 13,
+      "saldo": 1,
+      "gm": 43
     },
     {
       "nome": "Coritiba",
       "pos": 12,
-      "pts": 45,
+      "pts": 46,
       "v": 12,
       "saldo": -11,
-      "gm": 41
+      "gm": 43
     },
     {
       "nome": "VITÓRIA",
       "pos": 13,
       "pts": 44,
       "v": 12,
-      "saldo": -12,
+      "saldo": -13,
+      "gm": 44
+    },
+    {
+      "nome": "Corinthians",
+      "pos": 14,
+      "pts": 44,
+      "v": 11,
+      "saldo": 0,
+      "gm": 44
+    },
+    {
+      "nome": "Mirassol",
+      "pos": 15,
+      "pts": 44,
+      "v": 11,
+      "saldo": -7,
       "gm": 42
     },
     {
       "nome": "Botafogo",
-      "pos": 14,
+      "pos": 16,
       "pts": 43,
       "v": 11,
-      "saldo": -11,
-      "gm": 47
-    },
-    {
-      "nome": "GRÊMIO",
-      "pos": 15,
-      "pts": 41,
-      "v": 10,
-      "saldo": -8,
-      "gm": 39
-    },
-    {
-      "nome": "Mirassol",
-      "pos": 16,
-      "pts": 41,
-      "v": 10,
-      "saldo": -10,
-      "gm": 39
-    },
-    {
-      "nome": "Corinthians",
-      "pos": 17,
-      "pts": 40,
-      "v": 10,
-      "saldo": -2,
-      "gm": 40
+      "saldo": -12,
+      "gm": 48
     },
     {
       "nome": "Internacional",
+      "pos": 17,
+      "pts": 41,
+      "v": 10,
+      "saldo": -7,
+      "gm": 42
+    },
+    {
+      "nome": "GRÊMIO",
       "pos": 18,
-      "pts": 38,
-      "v": 9,
-      "saldo": -8,
+      "pts": 41,
+      "v": 10,
+      "saldo": -9,
       "gm": 41
     },
     {
@@ -293,19 +293,19 @@
       "pos": 19,
       "pts": 32,
       "v": 7,
-      "saldo": -20,
-      "gm": 41
+      "saldo": -22,
+      "gm": 42
     },
     {
       "nome": "Chapecoense",
       "pos": 20,
-      "pts": 21,
-      "v": 4,
-      "saldo": -40,
-      "gm": 34
+      "pts": 24,
+      "v": 5,
+      "saldo": -37,
+      "gm": 37
     }
   ],
-  "last_context": "classificacao_delta",
-  "updated_at": "2026-11-23T22:03:29.932070-03:00",
-  "last_image": "output/classificacao_brasileirao_parcial_ao_vivo.png"
+  "last_context": "classificacao_abertura",
+  "updated_at": "2026-11-29T22:03:23.324687-03:00",
+  "last_image": "output/classificacao_brasileirao_abertura.png"
 }
