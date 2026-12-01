@@ -5,7 +5,7 @@
   "ano": 2026,
   "rodada": 38,
   "tipo": "ECONOMICO",
-  "atualizado_em": "2026-12-01T14:10:06.205Z",
+  "atualizado_em": "2026-12-01T14:54:55.118Z",
   "dados": [
     {
       "RODADA": 38,
@@ -17,28 +17,6 @@
       "PRECO": 5.23,
       "EXP_SCORE": 3.4565,
       "ATLETA_ID": 113690
-    },
-    {
-      "RODADA": 38,
-      "TIPO": "ECONOMICO",
-      "STATUS": "TITULAR",
-      "POS": "LAT",
-      "NOME": "Matheus Bahia",
-      "CLUBE": "INT",
-      "PRECO": 9.41,
-      "EXP_SCORE": 4.3371,
-      "ATLETA_ID": 97899
-    },
-    {
-      "RODADA": 38,
-      "TIPO": "ECONOMICO",
-      "STATUS": "TITULAR",
-      "POS": "LAT",
-      "NOME": "Arthur",
-      "CLUBE": "PAL",
-      "PRECO": 5.01,
-      "EXP_SCORE": 3.9896,
-      "ATLETA_ID": 145404
     },
     {
       "RODADA": 38,
@@ -66,12 +44,12 @@
       "RODADA": 38,
       "TIPO": "ECONOMICO",
       "STATUS": "TITULAR",
-      "POS": "MEI",
-      "NOME": "Rodrigo Nestor",
-      "CLUBE": "BAH",
-      "PRECO": 7.78,
-      "EXP_SCORE": 5.4436,
-      "ATLETA_ID": 106822
+      "POS": "ZAG",
+      "NOME": "Luan Peres",
+      "CLUBE": "SAN",
+      "PRECO": 5,
+      "EXP_SCORE": 3.1373,
+      "ATLETA_ID": 84847
     },
     {
       "RODADA": 38,
@@ -81,8 +59,19 @@
       "NOME": "José Welison",
       "CLUBE": "REM",
       "PRECO": 3.79,
-      "EXP_SCORE": 3.6169,
+      "EXP_SCORE": 3.7079,
       "ATLETA_ID": 86859
+    },
+    {
+      "RODADA": 38,
+      "TIPO": "ECONOMICO",
+      "STATUS": "TITULAR",
+      "POS": "MEI",
+      "NOME": "Rodrigo Nestor",
+      "CLUBE": "BAH",
+      "PRECO": 7.78,
+      "EXP_SCORE": 5.4363,
+      "ATLETA_ID": 106822
     },
     {
       "RODADA": 38,
@@ -92,8 +81,19 @@
       "NOME": "Josué",
       "CLUBE": "CFC",
       "PRECO": 8.1,
-      "EXP_SCORE": 4.6906,
+      "EXP_SCORE": 4.6826,
       "ATLETA_ID": 84626
+    },
+    {
+      "RODADA": 38,
+      "TIPO": "ECONOMICO",
+      "STATUS": "TITULAR",
+      "POS": "MEI",
+      "NOME": "Patrick",
+      "CLUBE": "REM",
+      "PRECO": 5.14,
+      "EXP_SCORE": 3.9934,
+      "ATLETA_ID": 83433
     },
     {
       "RODADA": 38,
@@ -103,7 +103,7 @@
       "NOME": "Neymar",
       "CLUBE": "SAN",
       "PRECO": 20.73,
-      "EXP_SCORE": 8.495,
+      "EXP_SCORE": 8.4833,
       "ATLETA_ID": 63007
     },
     {
@@ -114,7 +114,7 @@
       "NOME": "Pedro",
       "CLUBE": "FLA",
       "PRECO": 16.48,
-      "EXP_SCORE": 10.7648,
+      "EXP_SCORE": 10.7564,
       "ATLETA_ID": 94583
     },
     {
@@ -125,7 +125,7 @@
       "NOME": "Jajá",
       "CLUBE": "REM",
       "PRECO": 6.55,
-      "EXP_SCORE": 5.3488,
+      "EXP_SCORE": 5.4833,
       "ATLETA_ID": 105048
     },
     {
@@ -136,7 +136,7 @@
       "NOME": "Rafael Guanaes",
       "CLUBE": "MIR",
       "PRECO": 8.03,
-      "EXP_SCORE": 3.7227,
+      "EXP_SCORE": 3.7169,
       "ATLETA_ID": 104027
     },
     {
@@ -154,23 +154,12 @@
       "RODADA": 38,
       "TIPO": "ECONOMICO",
       "STATUS": "RESERVA",
-      "POS": "LAT",
-      "NOME": "Ryan Augusto",
-      "CLUBE": "RBB",
-      "PRECO": 4.43,
-      "EXP_SCORE": 3.2244,
-      "ATLETA_ID": 148125
-    },
-    {
-      "RODADA": 38,
-      "TIPO": "ECONOMICO",
-      "STATUS": "RESERVA",
       "POS": "ZAG",
-      "NOME": "Luan Peres",
-      "CLUBE": "SAN",
-      "PRECO": 5,
-      "EXP_SCORE": 3.1373,
-      "ATLETA_ID": 84847
+      "NOME": "Kauan",
+      "CLUBE": "CHA",
+      "PRECO": 4.82,
+      "EXP_SCORE": 2.4287,
+      "ATLETA_ID": 130806
     },
     {
       "RODADA": 38,
@@ -180,7 +169,7 @@
       "NOME": "Fabinho",
       "CLUBE": "RBB",
       "PRECO": 3.04,
-      "EXP_SCORE": 1.6807,
+      "EXP_SCORE": 1.6782,
       "ATLETA_ID": 111760
     },
     {
@@ -191,7 +180,7 @@
       "NOME": "Leozinho",
       "CLUBE": "CAP",
       "PRECO": 5.88,
-      "EXP_SCORE": 4.7737,
+      "EXP_SCORE": 4.7664,
       "ATLETA_ID": 123101
     }
   ]
