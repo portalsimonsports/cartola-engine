@@ -5,7 +5,7 @@
   "ano": 2026,
   "rodada": 38,
   "tipo": "ECONOMICO",
-  "atualizado_em": "2026-12-01T14:54:55.118Z",
+  "atualizado_em": "2026-12-01T15:55:02.599Z",
   "dados": [
     {
       "RODADA": 38,
@@ -15,8 +15,30 @@
       "NOME": "Diógenes",
       "CLUBE": "SAN",
       "PRECO": 5.23,
-      "EXP_SCORE": 3.4565,
+      "EXP_SCORE": 3.4572,
       "ATLETA_ID": 113690
+    },
+    {
+      "RODADA": 38,
+      "TIPO": "ECONOMICO",
+      "STATUS": "TITULAR",
+      "POS": "LAT",
+      "NOME": "Matheus Bahia",
+      "CLUBE": "INT",
+      "PRECO": 9.41,
+      "EXP_SCORE": 4.3384,
+      "ATLETA_ID": 97899
+    },
+    {
+      "RODADA": 38,
+      "TIPO": "ECONOMICO",
+      "STATUS": "TITULAR",
+      "POS": "LAT",
+      "NOME": "Arthur",
+      "CLUBE": "PAL",
+      "PRECO": 5.01,
+      "EXP_SCORE": 3.9904,
+      "ATLETA_ID": 145404
     },
     {
       "RODADA": 38,
@@ -26,19 +48,8 @@
       "NOME": "Juninho",
       "CLUBE": "INT",
       "PRECO": 7.46,
-      "EXP_SCORE": 3.3939,
+      "EXP_SCORE": 3.3949,
       "ATLETA_ID": 92182
-    },
-    {
-      "RODADA": 38,
-      "TIPO": "ECONOMICO",
-      "STATUS": "TITULAR",
-      "POS": "ZAG",
-      "NOME": "Marcos Victor",
-      "CLUBE": "BAH",
-      "PRECO": 5.02,
-      "EXP_SCORE": 3.2919,
-      "ATLETA_ID": 115537
     },
     {
       "RODADA": 38,
@@ -48,7 +59,7 @@
       "NOME": "Luan Peres",
       "CLUBE": "SAN",
       "PRECO": 5,
-      "EXP_SCORE": 3.1373,
+      "EXP_SCORE": 3.1378,
       "ATLETA_ID": 84847
     },
     {
@@ -59,7 +70,7 @@
       "NOME": "José Welison",
       "CLUBE": "REM",
       "PRECO": 3.79,
-      "EXP_SCORE": 3.7079,
+      "EXP_SCORE": 3.7077,
       "ATLETA_ID": 86859
     },
     {
@@ -70,7 +81,7 @@
       "NOME": "Rodrigo Nestor",
       "CLUBE": "BAH",
       "PRECO": 7.78,
-      "EXP_SCORE": 5.4363,
+      "EXP_SCORE": 5.4362,
       "ATLETA_ID": 106822
     },
     {
@@ -81,7 +92,7 @@
       "NOME": "Josué",
       "CLUBE": "CFC",
       "PRECO": 8.1,
-      "EXP_SCORE": 4.6826,
+      "EXP_SCORE": 4.6824,
       "ATLETA_ID": 84626
     },
     {
@@ -92,7 +103,7 @@
       "NOME": "Patrick",
       "CLUBE": "REM",
       "PRECO": 5.14,
-      "EXP_SCORE": 3.9934,
+      "EXP_SCORE": 3.9933,
       "ATLETA_ID": 83433
     },
     {
@@ -103,7 +114,7 @@
       "NOME": "Neymar",
       "CLUBE": "SAN",
       "PRECO": 20.73,
-      "EXP_SCORE": 8.4833,
+      "EXP_SCORE": 8.483,
       "ATLETA_ID": 63007
     },
     {
@@ -114,19 +125,8 @@
       "NOME": "Pedro",
       "CLUBE": "FLA",
       "PRECO": 16.48,
-      "EXP_SCORE": 10.7564,
+      "EXP_SCORE": 10.7562,
       "ATLETA_ID": 94583
-    },
-    {
-      "RODADA": 38,
-      "TIPO": "ECONOMICO",
-      "STATUS": "TITULAR",
-      "POS": "ATA",
-      "NOME": "Jajá",
-      "CLUBE": "REM",
-      "PRECO": 6.55,
-      "EXP_SCORE": 5.4833,
-      "ATLETA_ID": 105048
     },
     {
       "RODADA": 38,
@@ -136,7 +136,7 @@
       "NOME": "Rafael Guanaes",
       "CLUBE": "MIR",
       "PRECO": 8.03,
-      "EXP_SCORE": 3.7169,
+      "EXP_SCORE": 3.7168,
       "ATLETA_ID": 104027
     },
     {
@@ -147,8 +147,19 @@
       "NOME": "Matheus Aurélio",
       "CLUBE": "CHA",
       "PRECO": 2.61,
-      "EXP_SCORE": 0.3539,
+      "EXP_SCORE": 0.354,
       "ATLETA_ID": 97905
+    },
+    {
+      "RODADA": 38,
+      "TIPO": "ECONOMICO",
+      "STATUS": "RESERVA",
+      "POS": "LAT",
+      "NOME": "Ryan Augusto",
+      "CLUBE": "RBB",
+      "PRECO": 4.43,
+      "EXP_SCORE": 3.2252,
+      "ATLETA_ID": 148125
     },
     {
       "RODADA": 38,
@@ -158,7 +169,7 @@
       "NOME": "Kauan",
       "CLUBE": "CHA",
       "PRECO": 4.82,
-      "EXP_SCORE": 2.4287,
+      "EXP_SCORE": 2.4296,
       "ATLETA_ID": 130806
     },
     {
@@ -169,7 +180,7 @@
       "NOME": "Fabinho",
       "CLUBE": "RBB",
       "PRECO": 3.04,
-      "EXP_SCORE": 1.6782,
+      "EXP_SCORE": 1.6781,
       "ATLETA_ID": 111760
     },
     {
@@ -177,11 +188,11 @@
       "TIPO": "ECONOMICO",
       "STATUS": "RESERVA",
       "POS": "ATA",
-      "NOME": "Leozinho",
-      "CLUBE": "CAP",
-      "PRECO": 5.88,
-      "EXP_SCORE": 4.7664,
-      "ATLETA_ID": 123101
+      "NOME": "Samuel Lino",
+      "CLUBE": "FLA",
+      "PRECO": 13.56,
+      "EXP_SCORE": 12.6975,
+      "ATLETA_ID": 98873
     }
   ]
 }
