@@ -5,7 +5,7 @@
   "ano": 2026,
   "rodada": 38,
   "tipo": "INTERMEDIARIO",
-  "atualizado_em": "2026-12-02T23:34:52.497Z",
+  "atualizado_em": "2026-12-02T23:39:49.918Z",
   "dados": [
     {
       "RODADA": 38,
@@ -15,7 +15,7 @@
       "NOME": "Weverton",
       "CLUBE": "GRE",
       "PRECO": 8.03,
-      "EXP_SCORE": 6.325,
+      "EXP_SCORE": 6.4038,
       "ATLETA_ID": 71631
     },
     {
@@ -26,7 +26,7 @@
       "NOME": "Cuiabano",
       "CLUBE": "VAS",
       "PRECO": 13,
-      "EXP_SCORE": 6.5788,
+      "EXP_SCORE": 6.5474,
       "ATLETA_ID": 116065
     },
     {
@@ -37,8 +37,19 @@
       "NOME": "Luciano Juba",
       "CLUBE": "BAH",
       "PRECO": 10.74,
-      "EXP_SCORE": 5.9799,
+      "EXP_SCORE": 5.9604,
       "ATLETA_ID": 107093
+    },
+    {
+      "RODADA": 38,
+      "TIPO": "INTERMEDIARIO",
+      "STATUS": "TITULAR",
+      "POS": "ZAG",
+      "NOME": "Balbuena",
+      "CLUBE": "GRE",
+      "PRECO": 6.86,
+      "EXP_SCORE": 3.8329,
+      "ATLETA_ID": 87887
     },
     {
       "RODADA": 38,
@@ -48,19 +59,8 @@
       "NOME": "Noriega",
       "CLUBE": "GRE",
       "PRECO": 7.44,
-      "EXP_SCORE": 3.6842,
+      "EXP_SCORE": 3.73,
       "ATLETA_ID": 130048
-    },
-    {
-      "RODADA": 38,
-      "TIPO": "INTERMEDIARIO",
-      "STATUS": "TITULAR",
-      "POS": "ZAG",
-      "NOME": "Léo Pereira",
-      "CLUBE": "FLA",
-      "PRECO": 8.51,
-      "EXP_SCORE": 3.591,
-      "ATLETA_ID": 83528
     },
     {
       "RODADA": 38,
@@ -70,7 +70,7 @@
       "NOME": "Neymar",
       "CLUBE": "SAN",
       "PRECO": 20.73,
-      "EXP_SCORE": 8.5977,
+      "EXP_SCORE": 8.6044,
       "ATLETA_ID": 63007
     },
     {
@@ -81,7 +81,7 @@
       "NOME": "Matheus Pereira",
       "CLUBE": "CRU",
       "PRECO": 14.77,
-      "EXP_SCORE": 7.1612,
+      "EXP_SCORE": 7.1676,
       "ATLETA_ID": 96610
     },
     {
@@ -92,8 +92,19 @@
       "NOME": "Baralhas",
       "CLUBE": "VIT",
       "PRECO": 10.96,
-      "EXP_SCORE": 5.9495,
+      "EXP_SCORE": 5.9267,
       "ATLETA_ID": 99440
+    },
+    {
+      "RODADA": 38,
+      "TIPO": "INTERMEDIARIO",
+      "STATUS": "TITULAR",
+      "POS": "ATA",
+      "NOME": "Samuel Lino",
+      "CLUBE": "FLA",
+      "PRECO": 13.56,
+      "EXP_SCORE": 12.7,
+      "ATLETA_ID": 98873
     },
     {
       "RODADA": 38,
@@ -103,19 +114,8 @@
       "NOME": "Pedro",
       "CLUBE": "FLA",
       "PRECO": 16.48,
-      "EXP_SCORE": 10.7531,
+      "EXP_SCORE": 10.7583,
       "ATLETA_ID": 94583
-    },
-    {
-      "RODADA": 38,
-      "TIPO": "INTERMEDIARIO",
-      "STATUS": "TITULAR",
-      "POS": "ATA",
-      "NOME": "Renê",
-      "CLUBE": "VIT",
-      "PRECO": 11.63,
-      "EXP_SCORE": 7.8305,
-      "ATLETA_ID": 130209
     },
     {
       "RODADA": 38,
@@ -125,7 +125,7 @@
       "NOME": "Jajá",
       "CLUBE": "REM",
       "PRECO": 6.55,
-      "EXP_SCORE": 5.2663,
+      "EXP_SCORE": 5.2722,
       "ATLETA_ID": 105048
     },
     {
@@ -136,7 +136,7 @@
       "NOME": "Rafael Guanaes",
       "CLUBE": "MIR",
       "PRECO": 8.03,
-      "EXP_SCORE": 3.7379,
+      "EXP_SCORE": 3.7759,
       "ATLETA_ID": 104027
     },
     {
@@ -144,11 +144,11 @@
       "TIPO": "INTERMEDIARIO",
       "STATUS": "RESERVA",
       "POS": "GOL",
-      "NOME": "Diógenes",
-      "CLUBE": "SAN",
-      "PRECO": 5.23,
-      "EXP_SCORE": 3.4519,
-      "ATLETA_ID": 113690
+      "NOME": "Walter",
+      "CLUBE": "MIR",
+      "PRECO": 7.04,
+      "EXP_SCORE": 3.4503,
+      "ATLETA_ID": 51413
     },
     {
       "RODADA": 38,
@@ -158,7 +158,7 @@
       "NOME": "Marlon",
       "CLUBE": "GRE",
       "PRECO": 9.52,
-      "EXP_SCORE": 5.4814,
+      "EXP_SCORE": 5.5496,
       "ATLETA_ID": 91706
     },
     {
@@ -169,7 +169,7 @@
       "NOME": "Gustavo Martins",
       "CLUBE": "GRE",
       "PRECO": 6.13,
-      "EXP_SCORE": 3.2709,
+      "EXP_SCORE": 3.3116,
       "ATLETA_ID": 111309
     },
     {
@@ -180,7 +180,7 @@
       "NOME": "Rodrigo Nestor",
       "CLUBE": "BAH",
       "PRECO": 7.78,
-      "EXP_SCORE": 5.3618,
+      "EXP_SCORE": 5.3666,
       "ATLETA_ID": 106822
     },
     {
@@ -191,7 +191,7 @@
       "NOME": "Leozinho",
       "CLUBE": "CAP",
       "PRECO": 5.88,
-      "EXP_SCORE": 4.6504,
+      "EXP_SCORE": 4.6554,
       "ATLETA_ID": 123101
     }
   ]
