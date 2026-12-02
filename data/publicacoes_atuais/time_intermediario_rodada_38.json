@@ -5,7 +5,7 @@
   "ano": 2026,
   "rodada": 38,
   "tipo": "INTERMEDIARIO",
-  "atualizado_em": "2026-12-01T22:50:02.618Z",
+  "atualizado_em": "2026-12-02T21:19:48.636Z",
   "dados": [
     {
       "rodada": 38,
@@ -15,7 +15,7 @@
       "nome": "Weverton",
       "clube": "GRE",
       "preco": 8.03,
-      "exp_score": 6.3511,
+      "exp_score": 6.3414,
       "atleta_id": 71631
     },
     {
@@ -26,7 +26,7 @@
       "nome": "Cuiabano",
       "clube": "VAS",
       "preco": 13,
-      "exp_score": 6.6259,
+      "exp_score": 6.6084,
       "atleta_id": 116065
     },
     {
@@ -37,7 +37,7 @@
       "nome": "Luciano Juba",
       "clube": "BAH",
       "preco": 10.74,
-      "exp_score": 6.0092,
+      "exp_score": 5.9983,
       "atleta_id": 107093
     },
     {
@@ -48,7 +48,7 @@
       "nome": "Noriega",
       "clube": "GRE",
       "preco": 7.44,
-      "exp_score": 3.6994,
+      "exp_score": 3.6937,
       "atleta_id": 130048
     },
     {
@@ -59,7 +59,7 @@
       "nome": "Léo Pereira",
       "clube": "FLA",
       "preco": 8.51,
-      "exp_score": 3.6067,
+      "exp_score": 3.6009,
       "atleta_id": 83528
     },
     {
@@ -70,7 +70,7 @@
       "nome": "Neymar",
       "clube": "SAN",
       "preco": 20.73,
-      "exp_score": 8.3734,
+      "exp_score": 8.3683,
       "atleta_id": 63007
     },
     {
@@ -81,7 +81,7 @@
       "nome": "Matheus Pereira",
       "clube": "CRU",
       "preco": 14.77,
-      "exp_score": 7.1692,
+      "exp_score": 7.165,
       "atleta_id": 96610
     },
     {
@@ -89,22 +89,11 @@
       "tipo": "INTERMEDIARIO",
       "status": "TITULAR",
       "pos": "MEI",
-      "nome": "Carrascal",
-      "clube": "FLA",
-      "preco": 11.55,
-      "exp_score": 6.9261,
-      "atleta_id": 105436
-    },
-    {
-      "rodada": 38,
-      "tipo": "INTERMEDIARIO",
-      "status": "TITULAR",
-      "pos": "ATA",
-      "nome": "Samuel Lino",
-      "clube": "FLA",
-      "preco": 13.56,
-      "exp_score": 12.7016,
-      "atleta_id": 98873
+      "nome": "Baralhas",
+      "clube": "VIT",
+      "preco": 10.96,
+      "exp_score": 5.9528,
+      "atleta_id": 99440
     },
     {
       "rodada": 38,
@@ -114,7 +103,7 @@
       "nome": "Pedro",
       "clube": "FLA",
       "preco": 16.48,
-      "exp_score": 10.7597,
+      "exp_score": 10.7562,
       "atleta_id": 94583
     },
     {
@@ -122,11 +111,22 @@
       "tipo": "INTERMEDIARIO",
       "status": "TITULAR",
       "pos": "ATA",
-      "nome": "Wallace Yan",
-      "clube": "RBB",
-      "preco": 5.19,
-      "exp_score": 4.3613,
-      "atleta_id": 122573
+      "nome": "Renê",
+      "clube": "VIT",
+      "preco": 11.63,
+      "exp_score": 7.8348,
+      "atleta_id": 130209
+    },
+    {
+      "rodada": 38,
+      "tipo": "INTERMEDIARIO",
+      "status": "TITULAR",
+      "pos": "ATA",
+      "nome": "Jajá",
+      "clube": "REM",
+      "preco": 6.55,
+      "exp_score": 5.2698,
+      "atleta_id": 105048
     },
     {
       "rodada": 38,
@@ -136,7 +136,7 @@
       "nome": "Rafael Guanaes",
       "clube": "MIR",
       "preco": 8.03,
-      "exp_score": 3.7387,
+      "exp_score": 3.7364,
       "atleta_id": 104027
     },
     {
@@ -147,7 +147,7 @@
       "nome": "Diógenes",
       "clube": "SAN",
       "preco": 5.23,
-      "exp_score": 3.4256,
+      "exp_score": 3.4193,
       "atleta_id": 113690
     },
     {
@@ -158,7 +158,7 @@
       "nome": "Marlon",
       "clube": "GRE",
       "preco": 9.52,
-      "exp_score": 5.504,
+      "exp_score": 5.4956,
       "atleta_id": 91706
     },
     {
@@ -169,7 +169,7 @@
       "nome": "Gustavo Martins",
       "clube": "GRE",
       "preco": 6.13,
-      "exp_score": 3.2844,
+      "exp_score": 3.2794,
       "atleta_id": 111309
     },
     {
@@ -177,22 +177,22 @@
       "tipo": "INTERMEDIARIO",
       "status": "RESERVA",
       "pos": "MEI",
-      "nome": "Baralhas",
-      "clube": "VIT",
-      "preco": 10.96,
-      "exp_score": 5.9564,
-      "atleta_id": 99440
+      "nome": "Rodrigo Nestor",
+      "clube": "BAH",
+      "preco": 7.78,
+      "exp_score": 5.3646,
+      "atleta_id": 106822
     },
     {
       "rodada": 38,
       "tipo": "INTERMEDIARIO",
       "status": "RESERVA",
       "pos": "ATA",
-      "nome": "Tarzia",
-      "clube": "VIT",
-      "preco": 4.48,
-      "exp_score": 3.8766,
-      "atleta_id": 143153
+      "nome": "Leozinho",
+      "clube": "CAP",
+      "preco": 5.88,
+      "exp_score": 4.6533,
+      "atleta_id": 123101
     }
   ],
   "modelo": "INTERMEDIARIO",
@@ -207,7 +207,7 @@
       "nome": "Weverton",
       "clube": "GRE",
       "preco": 8.03,
-      "exp_score": 6.3511,
+      "exp_score": 6.3414,
       "atleta_id": 71631
     },
     {
@@ -218,7 +218,7 @@
       "nome": "Cuiabano",
       "clube": "VAS",
       "preco": 13,
-      "exp_score": 6.6259,
+      "exp_score": 6.6084,
       "atleta_id": 116065
     },
     {
@@ -229,7 +229,7 @@
       "nome": "Luciano Juba",
       "clube": "BAH",
       "preco": 10.74,
-      "exp_score": 6.0092,
+      "exp_score": 5.9983,
       "atleta_id": 107093
     },
     {
@@ -240,7 +240,7 @@
       "nome": "Noriega",
       "clube": "GRE",
       "preco": 7.44,
-      "exp_score": 3.6994,
+      "exp_score": 3.6937,
       "atleta_id": 130048
     },
     {
@@ -251,7 +251,7 @@
       "nome": "Léo Pereira",
       "clube": "FLA",
       "preco": 8.51,
-      "exp_score": 3.6067,
+      "exp_score": 3.6009,
       "atleta_id": 83528
     },
     {
@@ -262,7 +262,7 @@
       "nome": "Neymar",
       "clube": "SAN",
       "preco": 20.73,
-      "exp_score": 8.3734,
+      "exp_score": 8.3683,
       "atleta_id": 63007
     },
     {
@@ -273,7 +273,7 @@
       "nome": "Matheus Pereira",
       "clube": "CRU",
       "preco": 14.77,
-      "exp_score": 7.1692,
+      "exp_score": 7.165,
       "atleta_id": 96610
     },
     {
@@ -281,22 +281,11 @@
       "tipo": "INTERMEDIARIO",
       "status": "TITULAR",
       "pos": "MEI",
-      "nome": "Carrascal",
-      "clube": "FLA",
-      "preco": 11.55,
-      "exp_score": 6.9261,
-      "atleta_id": 105436
-    },
-    {
-      "rodada": 38,
-      "tipo": "INTERMEDIARIO",
-      "status": "TITULAR",
-      "pos": "ATA",
-      "nome": "Samuel Lino",
-      "clube": "FLA",
-      "preco": 13.56,
-      "exp_score": 12.7016,
-      "atleta_id": 98873
+      "nome": "Baralhas",
+      "clube": "VIT",
+      "preco": 10.96,
+      "exp_score": 5.9528,
+      "atleta_id": 99440
     },
     {
       "rodada": 38,
@@ -306,7 +295,7 @@
       "nome": "Pedro",
       "clube": "FLA",
       "preco": 16.48,
-      "exp_score": 10.7597,
+      "exp_score": 10.7562,
       "atleta_id": 94583
     },
     {
@@ -314,11 +303,22 @@
       "tipo": "INTERMEDIARIO",
       "status": "TITULAR",
       "pos": "ATA",
-      "nome": "Wallace Yan",
-      "clube": "RBB",
-      "preco": 5.19,
-      "exp_score": 4.3613,
-      "atleta_id": 122573
+      "nome": "Renê",
+      "clube": "VIT",
+      "preco": 11.63,
+      "exp_score": 7.8348,
+      "atleta_id": 130209
+    },
+    {
+      "rodada": 38,
+      "tipo": "INTERMEDIARIO",
+      "status": "TITULAR",
+      "pos": "ATA",
+      "nome": "Jajá",
+      "clube": "REM",
+      "preco": 6.55,
+      "exp_score": 5.2698,
+      "atleta_id": 105048
     },
     {
       "rodada": 38,
@@ -328,7 +328,7 @@
       "nome": "Rafael Guanaes",
       "clube": "MIR",
       "preco": 8.03,
-      "exp_score": 3.7387,
+      "exp_score": 3.7364,
       "atleta_id": 104027
     },
     {
@@ -339,7 +339,7 @@
       "nome": "Diógenes",
       "clube": "SAN",
       "preco": 5.23,
-      "exp_score": 3.4256,
+      "exp_score": 3.4193,
       "atleta_id": 113690
     },
     {
@@ -350,7 +350,7 @@
       "nome": "Marlon",
       "clube": "GRE",
       "preco": 9.52,
-      "exp_score": 5.504,
+      "exp_score": 5.4956,
       "atleta_id": 91706
     },
     {
@@ -361,7 +361,7 @@
       "nome": "Gustavo Martins",
       "clube": "GRE",
       "preco": 6.13,
-      "exp_score": 3.2844,
+      "exp_score": 3.2794,
       "atleta_id": 111309
     },
     {
@@ -369,22 +369,22 @@
       "tipo": "INTERMEDIARIO",
       "status": "RESERVA",
       "pos": "MEI",
-      "nome": "Baralhas",
-      "clube": "VIT",
-      "preco": 10.96,
-      "exp_score": 5.9564,
-      "atleta_id": 99440
+      "nome": "Rodrigo Nestor",
+      "clube": "BAH",
+      "preco": 7.78,
+      "exp_score": 5.3646,
+      "atleta_id": 106822
     },
     {
       "rodada": 38,
       "tipo": "INTERMEDIARIO",
       "status": "RESERVA",
       "pos": "ATA",
-      "nome": "Tarzia",
-      "clube": "VIT",
-      "preco": 4.48,
-      "exp_score": 3.8766,
-      "atleta_id": 143153
+      "nome": "Leozinho",
+      "clube": "CAP",
+      "preco": 5.88,
+      "exp_score": 4.6533,
+      "atleta_id": 123101
     }
   ],
   "jogadores": [
@@ -396,7 +396,7 @@
       "nome": "Weverton",
       "clube": "GRE",
       "preco": 8.03,
-      "exp_score": 6.3511,
+      "exp_score": 6.3414,
       "atleta_id": 71631
     },
     {
@@ -407,7 +407,7 @@
       "nome": "Cuiabano",
       "clube": "VAS",
       "preco": 13,
-      "exp_score": 6.6259,
+      "exp_score": 6.6084,
       "atleta_id": 116065
     },
     {
@@ -418,7 +418,7 @@
       "nome": "Luciano Juba",
       "clube": "BAH",
       "preco": 10.74,
-      "exp_score": 6.0092,
+      "exp_score": 5.9983,
       "atleta_id": 107093
     },
     {
@@ -429,7 +429,7 @@
       "nome": "Noriega",
       "clube": "GRE",
       "preco": 7.44,
-      "exp_score": 3.6994,
+      "exp_score": 3.6937,
       "atleta_id": 130048
     },
     {
@@ -440,7 +440,7 @@
       "nome": "Léo Pereira",
       "clube": "FLA",
       "preco": 8.51,
-      "exp_score": 3.6067,
+      "exp_score": 3.6009,
       "atleta_id": 83528
     },
     {
@@ -451,7 +451,7 @@
       "nome": "Neymar",
       "clube": "SAN",
       "preco": 20.73,
-      "exp_score": 8.3734,
+      "exp_score": 8.3683,
       "atleta_id": 63007
     },
     {
@@ -462,7 +462,7 @@
       "nome": "Matheus Pereira",
       "clube": "CRU",
       "preco": 14.77,
-      "exp_score": 7.1692,
+      "exp_score": 7.165,
       "atleta_id": 96610
     },
     {
@@ -470,22 +470,11 @@
       "tipo": "INTERMEDIARIO",
       "status": "TITULAR",
       "pos": "MEI",
-      "nome": "Carrascal",
-      "clube": "FLA",
-      "preco": 11.55,
-      "exp_score": 6.9261,
-      "atleta_id": 105436
-    },
-    {
-      "rodada": 38,
-      "tipo": "INTERMEDIARIO",
-      "status": "TITULAR",
-      "pos": "ATA",
-      "nome": "Samuel Lino",
-      "clube": "FLA",
-      "preco": 13.56,
-      "exp_score": 12.7016,
-      "atleta_id": 98873
+      "nome": "Baralhas",
+      "clube": "VIT",
+      "preco": 10.96,
+      "exp_score": 5.9528,
+      "atleta_id": 99440
     },
     {
       "rodada": 38,
@@ -495,7 +484,7 @@
       "nome": "Pedro",
       "clube": "FLA",
       "preco": 16.48,
-      "exp_score": 10.7597,
+      "exp_score": 10.7562,
       "atleta_id": 94583
     },
     {
@@ -503,11 +492,22 @@
       "tipo": "INTERMEDIARIO",
       "status": "TITULAR",
       "pos": "ATA",
-      "nome": "Wallace Yan",
-      "clube": "RBB",
-      "preco": 5.19,
-      "exp_score": 4.3613,
-      "atleta_id": 122573
+      "nome": "Renê",
+      "clube": "VIT",
+      "preco": 11.63,
+      "exp_score": 7.8348,
+      "atleta_id": 130209
+    },
+    {
+      "rodada": 38,
+      "tipo": "INTERMEDIARIO",
+      "status": "TITULAR",
+      "pos": "ATA",
+      "nome": "Jajá",
+      "clube": "REM",
+      "preco": 6.55,
+      "exp_score": 5.2698,
+      "atleta_id": 105048
     },
     {
       "rodada": 38,
@@ -517,7 +517,7 @@
       "nome": "Rafael Guanaes",
       "clube": "MIR",
       "preco": 8.03,
-      "exp_score": 3.7387,
+      "exp_score": 3.7364,
       "atleta_id": 104027
     }
   ],
@@ -530,7 +530,7 @@
       "nome": "Diógenes",
       "clube": "SAN",
       "preco": 5.23,
-      "exp_score": 3.4256,
+      "exp_score": 3.4193,
       "atleta_id": 113690
     },
     {
@@ -541,7 +541,7 @@
       "nome": "Marlon",
       "clube": "GRE",
       "preco": 9.52,
-      "exp_score": 5.504,
+      "exp_score": 5.4956,
       "atleta_id": 91706
     },
     {
@@ -552,7 +552,7 @@
       "nome": "Gustavo Martins",
       "clube": "GRE",
       "preco": 6.13,
-      "exp_score": 3.2844,
+      "exp_score": 3.2794,
       "atleta_id": 111309
     },
     {
@@ -560,27 +560,27 @@
       "tipo": "INTERMEDIARIO",
       "status": "RESERVA",
       "pos": "MEI",
-      "nome": "Baralhas",
-      "clube": "VIT",
-      "preco": 10.96,
-      "exp_score": 5.9564,
-      "atleta_id": 99440
+      "nome": "Rodrigo Nestor",
+      "clube": "BAH",
+      "preco": 7.78,
+      "exp_score": 5.3646,
+      "atleta_id": 106822
     },
     {
       "rodada": 38,
       "tipo": "INTERMEDIARIO",
       "status": "RESERVA",
       "pos": "ATA",
-      "nome": "Tarzia",
-      "clube": "VIT",
-      "preco": 4.48,
-      "exp_score": 3.8766,
-      "atleta_id": 143153
+      "nome": "Leozinho",
+      "clube": "CAP",
+      "preco": 5.88,
+      "exp_score": 4.6533,
+      "atleta_id": 123101
     }
   ],
-  "capitao": "Samuel Lino",
+  "capitao": "Pedro",
   "formacao": "4-3-3",
-  "evento_programado": "ATUALIZACAO_20H",
+  "evento_programado": "PRE_FECHAMENTO_TIMES",
   "blocos_topo": [],
   "pipeline_visual": "times_top5_aprovados_v2_2026_09_21_formacao_dinamica"
 }
