@@ -4,7 +4,7 @@
   "tipo_publicacao": "top5",
   "ano": 2026,
   "rodada": 38,
-  "atualizado_em": "2026-12-02T21:20:07.482Z",
+  "atualizado_em": "2026-12-02T23:50:07.133Z",
   "dados": [
     {
       "rodada": 38,
@@ -12,8 +12,8 @@
       "nome": "Weverton",
       "clube": "GRE",
       "preco": 8.03,
-      "exp_score": 6.3414,
-      "factor": 1.1569453270161358,
+      "exp_score": 6.4442,
+      "factor": 1.1756940064307828,
       "atleta_id": 71631
     },
     {
@@ -22,8 +22,8 @@
       "nome": "Ronaldo",
       "clube": "BAH",
       "preco": 9.17,
-      "exp_score": 5.5635,
-      "factor": 1.130454642634339,
+      "exp_score": 5.5505,
+      "factor": 1.1278032455287004,
       "atleta_id": 91101
     },
     {
@@ -32,8 +32,8 @@
       "nome": "Tiago Volpi",
       "clube": "RBB",
       "preco": 9.29,
-      "exp_score": 4.3864,
-      "factor": 1.1301902645466961,
+      "exp_score": 4.4902,
+      "factor": 1.1569308351818326,
       "atleta_id": 72018
     },
     {
@@ -42,8 +42,8 @@
       "nome": "Pedro Morisco",
       "clube": "CFC",
       "preco": 8.68,
-      "exp_score": 4.1801,
-      "factor": 1.0658365981554232,
+      "exp_score": 3.9642,
+      "factor": 1.0107996117597786,
       "atleta_id": 125803
     },
     {
@@ -52,8 +52,8 @@
       "nome": "Rossi",
       "clube": "FLA",
       "preco": 8.58,
-      "exp_score": 3.9585,
-      "factor": 1.1483001635502201,
+      "exp_score": 3.9502,
+      "factor": 1.1458963035187595,
       "atleta_id": 99552
     },
     {
@@ -62,8 +62,8 @@
       "nome": "Cuiabano",
       "clube": "VAS",
       "preco": 13,
-      "exp_score": 6.6084,
-      "factor": 1.0600419452921706,
+      "exp_score": 6.5858,
+      "factor": 1.056413846348171,
       "atleta_id": 116065
     },
     {
@@ -72,8 +72,8 @@
       "nome": "Luciano Juba",
       "clube": "BAH",
       "preco": 10.74,
-      "exp_score": 5.9983,
-      "factor": 1.130454642634339,
+      "exp_score": 5.9842,
+      "factor": 1.1278032455287004,
       "atleta_id": 107093
     },
     {
@@ -82,8 +82,8 @@
       "nome": "Matheus Bidu",
       "clube": "COR",
       "preco": 11.96,
-      "exp_score": 5.8077,
-      "factor": 0.9483306547067056,
+      "exp_score": 5.9123,
+      "factor": 0.9654142083131653,
       "atleta_id": 105531
     },
     {
@@ -92,8 +92,8 @@
       "nome": "Marlon",
       "clube": "GRE",
       "preco": 9.52,
-      "exp_score": 5.4956,
-      "factor": 1.1569453270161358,
+      "exp_score": 5.5846,
+      "factor": 1.1756940064307828,
       "atleta_id": 91706
     },
     {
@@ -102,9 +102,19 @@
       "nome": "Juninho Capixaba",
       "clube": "RBB",
       "preco": 11.63,
-      "exp_score": 5.3755,
-      "factor": 1.1301902645466961,
+      "exp_score": 5.5027,
+      "factor": 1.1569308351818326,
       "atleta_id": 94968
+    },
+    {
+      "rodada": 38,
+      "pos": "ZAG",
+      "nome": "Balbuena",
+      "clube": "GRE",
+      "preco": 6.86,
+      "exp_score": 3.8571,
+      "factor": 1.1756940064307828,
+      "atleta_id": 87887
     },
     {
       "rodada": 38,
@@ -112,19 +122,9 @@
       "nome": "Noriega",
       "clube": "GRE",
       "preco": 7.44,
-      "exp_score": 3.6937,
-      "factor": 1.1569453270161358,
+      "exp_score": 3.7536,
+      "factor": 1.1756940064307828,
       "atleta_id": 130048
-    },
-    {
-      "rodada": 38,
-      "pos": "ZAG",
-      "nome": "Léo Pereira",
-      "clube": "FLA",
-      "preco": 8.51,
-      "exp_score": 3.6009,
-      "factor": 1.1483001635502201,
-      "atleta_id": 83528
     },
     {
       "rodada": 38,
@@ -132,8 +132,8 @@
       "nome": "Gustavo Henrique",
       "clube": "COR",
       "preco": 8.54,
-      "exp_score": 3.4487,
-      "factor": 0.9483306547067056,
+      "exp_score": 3.5108,
+      "factor": 0.9654142083131653,
       "atleta_id": 78248
     },
     {
@@ -142,19 +142,19 @@
       "nome": "Juninho",
       "clube": "INT",
       "preco": 7.46,
-      "exp_score": 3.4215,
-      "factor": 0.8903437274837434,
+      "exp_score": 3.3894,
+      "factor": 0.8819837400031466,
       "atleta_id": 92182
     },
     {
       "rodada": 38,
       "pos": "ZAG",
-      "nome": "Gustavo Martins",
-      "clube": "GRE",
-      "preco": 6.13,
-      "exp_score": 3.2794,
-      "factor": 1.1569453270161358,
-      "atleta_id": 111309
+      "nome": "Léo Ortiz",
+      "clube": "FLA",
+      "preco": 8.09,
+      "exp_score": 3.2606,
+      "factor": 1.1458963035187595,
+      "atleta_id": 97867
     },
     {
       "rodada": 38,
@@ -162,8 +162,8 @@
       "nome": "Neymar",
       "clube": "SAN",
       "preco": 20.73,
-      "exp_score": 8.3683,
-      "factor": 1.0516549078096162,
+      "exp_score": 8.6104,
+      "factor": 1.0820698103530315,
       "atleta_id": 63007
     },
     {
@@ -172,8 +172,8 @@
       "nome": "Matheus Pereira",
       "clube": "CRU",
       "preco": 14.77,
-      "exp_score": 7.165,
-      "factor": 1.0573376983165235,
+      "exp_score": 7.1733,
+      "factor": 1.0585583023846454,
       "atleta_id": 96610
     },
     {
@@ -182,8 +182,8 @@
       "nome": "Baralhas",
       "clube": "VIT",
       "preco": 10.96,
-      "exp_score": 5.9528,
-      "factor": 0.9265842950092282,
+      "exp_score": 5.8498,
+      "factor": 0.9105465898768438,
       "atleta_id": 99440
     },
     {
@@ -192,8 +192,8 @@
       "nome": "Lescano",
       "clube": "VAS",
       "preco": 11.23,
-      "exp_score": 5.6629,
-      "factor": 1.0609909207852495,
+      "exp_score": 5.6693,
+      "factor": 1.0621909817274005,
       "atleta_id": 124552
     },
     {
@@ -202,9 +202,19 @@
       "nome": "Rodrigo Nestor",
       "clube": "BAH",
       "preco": 7.78,
-      "exp_score": 5.3646,
-      "factor": 1.056728827905069,
+      "exp_score": 5.3709,
+      "factor": 1.0579528558275195,
       "atleta_id": 106822
+    },
+    {
+      "rodada": 38,
+      "pos": "ATA",
+      "nome": "Samuel Lino",
+      "clube": "FLA",
+      "preco": 13.56,
+      "exp_score": 12.7054,
+      "factor": 1.1484094545409604,
+      "atleta_id": 98873
     },
     {
       "rodada": 38,
@@ -212,8 +222,8 @@
       "nome": "Pedro",
       "clube": "FLA",
       "preco": 16.48,
-      "exp_score": 10.7562,
-      "factor": 1.147696966759261,
+      "exp_score": 10.7629,
+      "factor": 1.1484094545409604,
       "atleta_id": 94583
     },
     {
@@ -222,8 +232,8 @@
       "nome": "Renê",
       "clube": "VIT",
       "preco": 11.63,
-      "exp_score": 7.8348,
-      "factor": 0.9265842950092282,
+      "exp_score": 7.6992,
+      "factor": 0.9105465898768438,
       "atleta_id": 130209
     },
     {
@@ -232,8 +242,8 @@
       "nome": "Kaio César",
       "clube": "COR",
       "preco": 11.33,
-      "exp_score": 7.1889,
-      "factor": 0.97312028561308,
+      "exp_score": 6.9988,
+      "factor": 0.9473825937575312,
       "atleta_id": 118844
     },
     {
@@ -242,19 +252,9 @@
       "nome": "Kaio Jorge",
       "clube": "CRU",
       "preco": 12.05,
-      "exp_score": 6.7225,
-      "factor": 1.0573376983165235,
+      "exp_score": 6.7303,
+      "factor": 1.0585583023846454,
       "atleta_id": 103445
-    },
-    {
-      "rodada": 38,
-      "pos": "ATA",
-      "nome": "Vitinho",
-      "clube": "INT",
-      "preco": 8.62,
-      "exp_score": 6.2943,
-      "factor": 1.0142186468800685,
-      "atleta_id": 101960
     },
     {
       "rodada": 38,
@@ -262,8 +262,8 @@
       "nome": "Leonardo Jardim",
       "clube": "FLA",
       "preco": 13.02,
-      "exp_score": 7.1601,
-      "factor": 1.1158164954603926,
+      "exp_score": 7.1645,
+      "factor": 1.1165091919148227,
       "atleta_id": 88963
     },
     {
@@ -272,8 +272,8 @@
       "nome": "Abel Ferreira",
       "clube": "PAL",
       "preco": 11.95,
-      "exp_score": 6.0073,
-      "factor": 1.0680723167844293,
+      "exp_score": 6.0127,
+      "factor": 1.0690334925568663,
       "atleta_id": 110506
     },
     {
@@ -282,8 +282,8 @@
       "nome": "Artur Jorge",
       "clube": "CRU",
       "preco": 11.88,
-      "exp_score": 5.9287,
-      "factor": 1.0279672066966201,
+      "exp_score": 5.9356,
+      "factor": 1.029153905096183,
       "atleta_id": 127273
     },
     {
@@ -292,19 +292,19 @@
       "nome": "Renato Gaúcho",
       "clube": "GRE",
       "preco": 9.69,
-      "exp_score": 5.7864,
-      "factor": 1.0614127966591473,
+      "exp_score": 5.7918,
+      "factor": 1.0624114208383029,
       "atleta_id": 41929
     },
     {
       "rodada": 38,
       "pos": "TEC",
-      "nome": "Vagner Mancini",
-      "clube": "RBB",
-      "preco": 8.23,
-      "exp_score": 5.2547,
-      "factor": 1.1212251533399205,
-      "atleta_id": 39850
+      "nome": "Odair Hellmann",
+      "clube": "CAP",
+      "preco": 8.82,
+      "exp_score": 5.1501,
+      "factor": 1.0441639343249272,
+      "atleta_id": 92273
     }
   ],
   "titulo": "TOP 5 DA RODADA",
@@ -315,8 +315,8 @@
       "nome": "Weverton",
       "clube": "GRE",
       "preco": 8.03,
-      "exp_score": 6.3414,
-      "factor": 1.1569453270161358,
+      "exp_score": 6.4442,
+      "factor": 1.1756940064307828,
       "atleta_id": 71631
     },
     {
@@ -325,8 +325,8 @@
       "nome": "Ronaldo",
       "clube": "BAH",
       "preco": 9.17,
-      "exp_score": 5.5635,
-      "factor": 1.130454642634339,
+      "exp_score": 5.5505,
+      "factor": 1.1278032455287004,
       "atleta_id": 91101
     },
     {
@@ -335,8 +335,8 @@
       "nome": "Tiago Volpi",
       "clube": "RBB",
       "preco": 9.29,
-      "exp_score": 4.3864,
-      "factor": 1.1301902645466961,
+      "exp_score": 4.4902,
+      "factor": 1.1569308351818326,
       "atleta_id": 72018
     },
     {
@@ -345,8 +345,8 @@
       "nome": "Pedro Morisco",
       "clube": "CFC",
       "preco": 8.68,
-      "exp_score": 4.1801,
-      "factor": 1.0658365981554232,
+      "exp_score": 3.9642,
+      "factor": 1.0107996117597786,
       "atleta_id": 125803
     },
     {
@@ -355,8 +355,8 @@
       "nome": "Rossi",
       "clube": "FLA",
       "preco": 8.58,
-      "exp_score": 3.9585,
-      "factor": 1.1483001635502201,
+      "exp_score": 3.9502,
+      "factor": 1.1458963035187595,
       "atleta_id": 99552
     },
     {
@@ -365,8 +365,8 @@
       "nome": "Cuiabano",
       "clube": "VAS",
       "preco": 13,
-      "exp_score": 6.6084,
-      "factor": 1.0600419452921706,
+      "exp_score": 6.5858,
+      "factor": 1.056413846348171,
       "atleta_id": 116065
     },
     {
@@ -375,8 +375,8 @@
       "nome": "Luciano Juba",
       "clube": "BAH",
       "preco": 10.74,
-      "exp_score": 5.9983,
-      "factor": 1.130454642634339,
+      "exp_score": 5.9842,
+      "factor": 1.1278032455287004,
       "atleta_id": 107093
     },
     {
@@ -385,8 +385,8 @@
       "nome": "Matheus Bidu",
       "clube": "COR",
       "preco": 11.96,
-      "exp_score": 5.8077,
-      "factor": 0.9483306547067056,
+      "exp_score": 5.9123,
+      "factor": 0.9654142083131653,
       "atleta_id": 105531
     },
     {
@@ -395,8 +395,8 @@
       "nome": "Marlon",
       "clube": "GRE",
       "preco": 9.52,
-      "exp_score": 5.4956,
-      "factor": 1.1569453270161358,
+      "exp_score": 5.5846,
+      "factor": 1.1756940064307828,
       "atleta_id": 91706
     },
     {
@@ -405,9 +405,19 @@
       "nome": "Juninho Capixaba",
       "clube": "RBB",
       "preco": 11.63,
-      "exp_score": 5.3755,
-      "factor": 1.1301902645466961,
+      "exp_score": 5.5027,
+      "factor": 1.1569308351818326,
       "atleta_id": 94968
+    },
+    {
+      "rodada": 38,
+      "pos": "ZAG",
+      "nome": "Balbuena",
+      "clube": "GRE",
+      "preco": 6.86,
+      "exp_score": 3.8571,
+      "factor": 1.1756940064307828,
+      "atleta_id": 87887
     },
     {
       "rodada": 38,
@@ -415,19 +425,9 @@
       "nome": "Noriega",
       "clube": "GRE",
       "preco": 7.44,
-      "exp_score": 3.6937,
-      "factor": 1.1569453270161358,
+      "exp_score": 3.7536,
+      "factor": 1.1756940064307828,
       "atleta_id": 130048
-    },
-    {
-      "rodada": 38,
-      "pos": "ZAG",
-      "nome": "Léo Pereira",
-      "clube": "FLA",
-      "preco": 8.51,
-      "exp_score": 3.6009,
-      "factor": 1.1483001635502201,
-      "atleta_id": 83528
     },
     {
       "rodada": 38,
@@ -435,8 +435,8 @@
       "nome": "Gustavo Henrique",
       "clube": "COR",
       "preco": 8.54,
-      "exp_score": 3.4487,
-      "factor": 0.9483306547067056,
+      "exp_score": 3.5108,
+      "factor": 0.9654142083131653,
       "atleta_id": 78248
     },
     {
@@ -445,19 +445,19 @@
       "nome": "Juninho",
       "clube": "INT",
       "preco": 7.46,
-      "exp_score": 3.4215,
-      "factor": 0.8903437274837434,
+      "exp_score": 3.3894,
+      "factor": 0.8819837400031466,
       "atleta_id": 92182
     },
     {
       "rodada": 38,
       "pos": "ZAG",
-      "nome": "Gustavo Martins",
-      "clube": "GRE",
-      "preco": 6.13,
-      "exp_score": 3.2794,
-      "factor": 1.1569453270161358,
-      "atleta_id": 111309
+      "nome": "Léo Ortiz",
+      "clube": "FLA",
+      "preco": 8.09,
+      "exp_score": 3.2606,
+      "factor": 1.1458963035187595,
+      "atleta_id": 97867
     },
     {
       "rodada": 38,
@@ -465,8 +465,8 @@
       "nome": "Neymar",
       "clube": "SAN",
       "preco": 20.73,
-      "exp_score": 8.3683,
-      "factor": 1.0516549078096162,
+      "exp_score": 8.6104,
+      "factor": 1.0820698103530315,
       "atleta_id": 63007
     },
     {
@@ -475,8 +475,8 @@
       "nome": "Matheus Pereira",
       "clube": "CRU",
       "preco": 14.77,
-      "exp_score": 7.165,
-      "factor": 1.0573376983165235,
+      "exp_score": 7.1733,
+      "factor": 1.0585583023846454,
       "atleta_id": 96610
     },
     {
@@ -485,8 +485,8 @@
       "nome": "Baralhas",
       "clube": "VIT",
       "preco": 10.96,
-      "exp_score": 5.9528,
-      "factor": 0.9265842950092282,
+      "exp_score": 5.8498,
+      "factor": 0.9105465898768438,
       "atleta_id": 99440
     },
     {
@@ -495,8 +495,8 @@
       "nome": "Lescano",
       "clube": "VAS",
       "preco": 11.23,
-      "exp_score": 5.6629,
-      "factor": 1.0609909207852495,
+      "exp_score": 5.6693,
+      "factor": 1.0621909817274005,
       "atleta_id": 124552
     },
     {
@@ -505,9 +505,19 @@
       "nome": "Rodrigo Nestor",
       "clube": "BAH",
       "preco": 7.78,
-      "exp_score": 5.3646,
-      "factor": 1.056728827905069,
+      "exp_score": 5.3709,
+      "factor": 1.0579528558275195,
       "atleta_id": 106822
+    },
+    {
+      "rodada": 38,
+      "pos": "ATA",
+      "nome": "Samuel Lino",
+      "clube": "FLA",
+      "preco": 13.56,
+      "exp_score": 12.7054,
+      "factor": 1.1484094545409604,
+      "atleta_id": 98873
     },
     {
       "rodada": 38,
@@ -515,8 +525,8 @@
       "nome": "Pedro",
       "clube": "FLA",
       "preco": 16.48,
-      "exp_score": 10.7562,
-      "factor": 1.147696966759261,
+      "exp_score": 10.7629,
+      "factor": 1.1484094545409604,
       "atleta_id": 94583
     },
     {
@@ -525,8 +535,8 @@
       "nome": "Renê",
       "clube": "VIT",
       "preco": 11.63,
-      "exp_score": 7.8348,
-      "factor": 0.9265842950092282,
+      "exp_score": 7.6992,
+      "factor": 0.9105465898768438,
       "atleta_id": 130209
     },
     {
@@ -535,8 +545,8 @@
       "nome": "Kaio César",
       "clube": "COR",
       "preco": 11.33,
-      "exp_score": 7.1889,
-      "factor": 0.97312028561308,
+      "exp_score": 6.9988,
+      "factor": 0.9473825937575312,
       "atleta_id": 118844
     },
     {
@@ -545,19 +555,9 @@
       "nome": "Kaio Jorge",
       "clube": "CRU",
       "preco": 12.05,
-      "exp_score": 6.7225,
-      "factor": 1.0573376983165235,
+      "exp_score": 6.7303,
+      "factor": 1.0585583023846454,
       "atleta_id": 103445
-    },
-    {
-      "rodada": 38,
-      "pos": "ATA",
-      "nome": "Vitinho",
-      "clube": "INT",
-      "preco": 8.62,
-      "exp_score": 6.2943,
-      "factor": 1.0142186468800685,
-      "atleta_id": 101960
     },
     {
       "rodada": 38,
@@ -565,8 +565,8 @@
       "nome": "Leonardo Jardim",
       "clube": "FLA",
       "preco": 13.02,
-      "exp_score": 7.1601,
-      "factor": 1.1158164954603926,
+      "exp_score": 7.1645,
+      "factor": 1.1165091919148227,
       "atleta_id": 88963
     },
     {
@@ -575,8 +575,8 @@
       "nome": "Abel Ferreira",
       "clube": "PAL",
       "preco": 11.95,
-      "exp_score": 6.0073,
-      "factor": 1.0680723167844293,
+      "exp_score": 6.0127,
+      "factor": 1.0690334925568663,
       "atleta_id": 110506
     },
     {
@@ -585,8 +585,8 @@
       "nome": "Artur Jorge",
       "clube": "CRU",
       "preco": 11.88,
-      "exp_score": 5.9287,
-      "factor": 1.0279672066966201,
+      "exp_score": 5.9356,
+      "factor": 1.029153905096183,
       "atleta_id": 127273
     },
     {
@@ -595,22 +595,22 @@
       "nome": "Renato Gaúcho",
       "clube": "GRE",
       "preco": 9.69,
-      "exp_score": 5.7864,
-      "factor": 1.0614127966591473,
+      "exp_score": 5.7918,
+      "factor": 1.0624114208383029,
       "atleta_id": 41929
     },
     {
       "rodada": 38,
       "pos": "TEC",
-      "nome": "Vagner Mancini",
-      "clube": "RBB",
-      "preco": 8.23,
-      "exp_score": 5.2547,
-      "factor": 1.1212251533399205,
-      "atleta_id": 39850
+      "nome": "Odair Hellmann",
+      "clube": "CAP",
+      "preco": 8.82,
+      "exp_score": 5.1501,
+      "factor": 1.0441639343249272,
+      "atleta_id": 92273
     }
   ],
-  "evento_programado": "PRE_FECHAMENTO_TOP5",
+  "evento_programado": "CONFIRMADOS",
   "blocos_topo": [],
   "pipeline_visual": "times_top5_aprovados_v2_2026_09_21_formacao_dinamica"
 }
