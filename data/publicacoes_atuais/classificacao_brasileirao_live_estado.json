@@ -163,17 +163,17 @@
     {
       "nome": "Cruzeiro",
       "pos": 3,
-      "pts": 70,
-      "v": 21,
-      "saldo": 10,
-      "gm": 61
+      "pts": 72,
+      "v": 22,
+      "saldo": 11,
+      "gm": 62
     },
     {
       "nome": "Fluminense",
       "pos": 4,
       "pts": 63,
       "v": 18,
-      "saldo": 13,
+      "saldo": 12,
       "gm": 57
     },
     {
@@ -205,8 +205,8 @@
       "pos": 8,
       "pts": 53,
       "v": 15,
-      "saldo": 5,
-      "gm": 47
+      "saldo": 6,
+      "gm": 48
     },
     {
       "nome": "Vasco",
@@ -233,40 +233,48 @@
       "gm": 44
     },
     {
-      "nome": "Coritiba",
+      "nome": "Corinthians",
       "pos": 12,
+      "pts": 47,
+      "v": 12,
+      "saldo": 1,
+      "gm": 45
+    },
+    {
+      "nome": "Coritiba",
+      "pos": 13,
       "pts": 47,
       "v": 12,
       "saldo": -11,
       "gm": 43
     },
     {
-      "nome": "Corinthians",
-      "pos": 13,
-      "pts": 45,
-      "v": 11,
-      "saldo": 0,
-      "gm": 44
-    },
-    {
-      "nome": "Mirassol",
-      "pos": 14,
-      "pts": 45,
-      "v": 11,
-      "saldo": -7,
-      "gm": 42
-    },
-    {
       "nome": "VITÓRIA",
-      "pos": 15,
+      "pos": 14,
       "pts": 44,
       "v": 12,
       "saldo": -16,
       "gm": 44
     },
     {
-      "nome": "Botafogo",
+      "nome": "GRÊMIO",
+      "pos": 15,
+      "pts": 44,
+      "v": 11,
+      "saldo": -8,
+      "gm": 42
+    },
+    {
+      "nome": "Mirassol",
       "pos": 16,
+      "pts": 44,
+      "v": 11,
+      "saldo": -8,
+      "gm": 42
+    },
+    {
+      "nome": "Botafogo",
+      "pos": 17,
       "pts": 43,
       "v": 11,
       "saldo": -15,
@@ -274,26 +282,18 @@
     },
     {
       "nome": "Internacional",
-      "pos": 17,
-      "pts": 42,
-      "v": 10,
-      "saldo": -7,
-      "gm": 43
-    },
-    {
-      "nome": "GRÊMIO",
       "pos": 18,
-      "pts": 42,
+      "pts": 41,
       "v": 10,
-      "saldo": -9,
-      "gm": 41
+      "saldo": -8,
+      "gm": 43
     },
     {
       "nome": "Remo",
       "pos": 19,
-      "pts": 33,
+      "pts": 32,
       "v": 7,
-      "saldo": -22,
+      "saldo": -23,
       "gm": 42
     },
     {
@@ -306,6 +306,6 @@
     }
   ],
   "last_context": "classificacao_delta",
-  "updated_at": "2026-12-02T23:03:18.472235-03:00",
+  "updated_at": "2026-12-02T23:13:31.528386-03:00",
   "last_image": "output/classificacao_brasileirao_parcial_ao_vivo.png"
 }
