@@ -163,9 +163,9 @@
     {
       "nome": "Cruzeiro",
       "pos": 3,
-      "pts": 72,
-      "v": 22,
-      "saldo": 11,
+      "pts": 70,
+      "v": 21,
+      "saldo": 10,
       "gm": 62
     },
     {
@@ -177,20 +177,20 @@
       "gm": 57
     },
     {
-      "nome": "Athletico-PR",
+      "nome": "Bahia",
       "pos": 5,
+      "pts": 60,
+      "v": 16,
+      "saldo": 6,
+      "gm": 54
+    },
+    {
+      "nome": "Athletico-PR",
+      "pos": 6,
       "pts": 58,
       "v": 16,
       "saldo": 6,
       "gm": 57
-    },
-    {
-      "nome": "Bahia",
-      "pos": 6,
-      "pts": 58,
-      "v": 15,
-      "saldo": 5,
-      "gm": 53
     },
     {
       "nome": "Santos",
@@ -219,9 +219,9 @@
     {
       "nome": "ATLÉTICO-MG",
       "pos": 10,
-      "pts": 53,
+      "pts": 52,
       "v": 14,
-      "saldo": 2,
+      "saldo": 1,
       "gm": 46
     },
     {
@@ -237,8 +237,8 @@
       "pos": 12,
       "pts": 47,
       "v": 12,
-      "saldo": 1,
-      "gm": 45
+      "saldo": 2,
+      "gm": 46
     },
     {
       "nome": "Coritiba",
@@ -283,17 +283,17 @@
     {
       "nome": "Internacional",
       "pos": 18,
-      "pts": 41,
+      "pts": 42,
       "v": 10,
-      "saldo": -8,
-      "gm": 43
+      "saldo": -7,
+      "gm": 44
     },
     {
       "nome": "Remo",
       "pos": 19,
       "pts": 32,
       "v": 7,
-      "saldo": -23,
+      "saldo": -24,
       "gm": 42
     },
     {
@@ -306,6 +306,6 @@
     }
   ],
   "last_context": "classificacao_delta",
-  "updated_at": "2026-12-02T23:13:31.528386-03:00",
+  "updated_at": "2026-12-02T23:23:21.969828-03:00",
   "last_image": "output/classificacao_brasileirao_parcial_ao_vivo.png"
 }
