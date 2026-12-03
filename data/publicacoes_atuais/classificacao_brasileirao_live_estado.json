@@ -155,9 +155,9 @@
     {
       "nome": "Palmeiras",
       "pos": 2,
-      "pts": 75,
+      "pts": 74,
       "v": 21,
-      "saldo": 35,
+      "saldo": 34,
       "gm": 64
     },
     {
@@ -177,32 +177,40 @@
       "gm": 57
     },
     {
-      "nome": "Bahia",
-      "pos": 5,
-      "pts": 60,
-      "v": 16,
-      "saldo": 6,
-      "gm": 54
-    },
-    {
       "nome": "Athletico-PR",
-      "pos": 6,
+      "pos": 5,
       "pts": 58,
       "v": 16,
       "saldo": 6,
       "gm": 57
     },
     {
+      "nome": "Bahia",
+      "pos": 6,
+      "pts": 57,
+      "v": 15,
+      "saldo": 4,
+      "gm": 54
+    },
+    {
       "nome": "Santos",
       "pos": 7,
       "pts": 56,
       "v": 15,
-      "saldo": 4,
-      "gm": 57
+      "saldo": 5,
+      "gm": 58
+    },
+    {
+      "nome": "ATLÉTICO-MG",
+      "pos": 8,
+      "pts": 55,
+      "v": 15,
+      "saldo": 3,
+      "gm": 48
     },
     {
       "nome": "RB Bragantino",
-      "pos": 8,
+      "pos": 9,
       "pts": 53,
       "v": 15,
       "saldo": 6,
@@ -210,19 +218,11 @@
     },
     {
       "nome": "Vasco",
-      "pos": 9,
+      "pos": 10,
       "pts": 53,
       "v": 15,
       "saldo": 0,
       "gm": 52
-    },
-    {
-      "nome": "ATLÉTICO-MG",
-      "pos": 10,
-      "pts": 52,
-      "v": 14,
-      "saldo": 1,
-      "gm": 46
     },
     {
       "nome": "SÃO PAULO",
@@ -233,20 +233,20 @@
       "gm": 44
     },
     {
-      "nome": "Corinthians",
+      "nome": "Coritiba",
       "pos": 12,
-      "pts": 47,
-      "v": 12,
-      "saldo": 2,
-      "gm": 46
+      "pts": 49,
+      "v": 13,
+      "saldo": -10,
+      "gm": 44
     },
     {
-      "nome": "Coritiba",
+      "nome": "Corinthians",
       "pos": 13,
       "pts": 47,
       "v": 12,
-      "saldo": -11,
-      "gm": 43
+      "saldo": 3,
+      "gm": 47
     },
     {
       "nome": "VITÓRIA",
@@ -277,7 +277,7 @@
       "pos": 17,
       "pts": 43,
       "v": 11,
-      "saldo": -15,
+      "saldo": -16,
       "gm": 48
     },
     {
@@ -293,7 +293,7 @@
       "pos": 19,
       "pts": 32,
       "v": 7,
-      "saldo": -24,
+      "saldo": -25,
       "gm": 42
     },
     {
@@ -306,6 +306,6 @@
     }
   ],
   "last_context": "classificacao_delta",
-  "updated_at": "2026-12-02T23:23:21.969828-03:00",
+  "updated_at": "2026-12-02T23:33:24.295291-03:00",
   "last_image": "output/classificacao_brasileirao_parcial_ao_vivo.png"
 }
