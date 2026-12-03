@@ -195,14 +195,22 @@
     {
       "nome": "Santos",
       "pos": 7,
-      "pts": 54,
-      "v": 14,
-      "saldo": 1,
-      "gm": 54
+      "pts": 56,
+      "v": 15,
+      "saldo": 2,
+      "gm": 55
+    },
+    {
+      "nome": "Vasco",
+      "pos": 8,
+      "pts": 53,
+      "v": 15,
+      "saldo": -2,
+      "gm": 50
     },
     {
       "nome": "ATLÉTICO-MG",
-      "pos": 8,
+      "pos": 9,
       "pts": 52,
       "v": 14,
       "saldo": 1,
@@ -210,19 +218,11 @@
     },
     {
       "nome": "RB Bragantino",
-      "pos": 9,
+      "pos": 10,
       "pts": 51,
       "v": 14,
       "saldo": 4,
       "gm": 46
-    },
-    {
-      "nome": "Vasco",
-      "pos": 10,
-      "pts": 51,
-      "v": 14,
-      "saldo": -3,
-      "gm": 49
     },
     {
       "nome": "SÃO PAULO",
@@ -241,16 +241,8 @@
       "gm": 43
     },
     {
-      "nome": "VITÓRIA",
-      "pos": 13,
-      "pts": 45,
-      "v": 12,
-      "saldo": -13,
-      "gm": 44
-    },
-    {
       "nome": "Corinthians",
-      "pos": 14,
+      "pos": 13,
       "pts": 45,
       "v": 11,
       "saldo": 0,
@@ -258,18 +250,26 @@
     },
     {
       "nome": "Mirassol",
-      "pos": 15,
+      "pos": 14,
       "pts": 45,
       "v": 11,
       "saldo": -7,
       "gm": 42
     },
     {
+      "nome": "VITÓRIA",
+      "pos": 15,
+      "pts": 44,
+      "v": 12,
+      "saldo": -14,
+      "gm": 44
+    },
+    {
       "nome": "Botafogo",
       "pos": 16,
-      "pts": 44,
+      "pts": 43,
       "v": 11,
-      "saldo": -12,
+      "saldo": -13,
       "gm": 48
     },
     {
@@ -305,7 +305,7 @@
       "gm": 37
     }
   ],
-  "last_context": "classificacao_abertura",
-  "updated_at": "2026-12-02T21:43:21.239661-03:00",
-  "last_image": "output/classificacao_brasileirao_abertura.png"
+  "last_context": "classificacao_delta",
+  "updated_at": "2026-12-02T21:53:21.606561-03:00",
+  "last_image": "output/classificacao_brasileirao_parcial_ao_vivo.png"
 }
