@@ -163,17 +163,17 @@
     {
       "nome": "Cruzeiro",
       "pos": 3,
-      "pts": 69,
+      "pts": 70,
       "v": 21,
-      "saldo": 9,
-      "gm": 60
+      "saldo": 10,
+      "gm": 61
     },
     {
       "nome": "Fluminense",
       "pos": 4,
-      "pts": 64,
+      "pts": 63,
       "v": 18,
-      "saldo": 14,
+      "saldo": 13,
       "gm": 57
     },
     {
@@ -201,27 +201,27 @@
       "gm": 57
     },
     {
-      "nome": "Vasco",
+      "nome": "RB Bragantino",
       "pos": 8,
       "pts": 53,
       "v": 15,
-      "saldo": -2,
-      "gm": 50
+      "saldo": 5,
+      "gm": 47
+    },
+    {
+      "nome": "Vasco",
+      "pos": 9,
+      "pts": 53,
+      "v": 15,
+      "saldo": 0,
+      "gm": 52
     },
     {
       "nome": "ATLÉTICO-MG",
-      "pos": 9,
+      "pos": 10,
       "pts": 53,
       "v": 14,
       "saldo": 2,
-      "gm": 46
-    },
-    {
-      "nome": "RB Bragantino",
-      "pos": 10,
-      "pts": 51,
-      "v": 14,
-      "saldo": 4,
       "gm": 46
     },
     {
@@ -261,24 +261,24 @@
       "pos": 15,
       "pts": 44,
       "v": 12,
-      "saldo": -14,
+      "saldo": -16,
       "gm": 44
     },
     {
-      "nome": "Internacional",
-      "pos": 16,
-      "pts": 44,
-      "v": 11,
-      "saldo": -6,
-      "gm": 43
-    },
-    {
       "nome": "Botafogo",
-      "pos": 17,
+      "pos": 16,
       "pts": 43,
       "v": 11,
       "saldo": -15,
       "gm": 48
+    },
+    {
+      "nome": "Internacional",
+      "pos": 17,
+      "pts": 42,
+      "v": 10,
+      "saldo": -7,
+      "gm": 43
     },
     {
       "nome": "GRÊMIO",
@@ -306,6 +306,6 @@
     }
   ],
   "last_context": "classificacao_delta",
-  "updated_at": "2026-12-02T22:23:30.839779-03:00",
+  "updated_at": "2026-12-02T23:03:18.472235-03:00",
   "last_image": "output/classificacao_brasileirao_parcial_ao_vivo.png"
 }
