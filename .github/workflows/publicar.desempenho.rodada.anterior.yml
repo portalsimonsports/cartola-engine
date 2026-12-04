@@ -68,6 +68,18 @@ jobs:
           from pathlib import Path
           import requests
 
+          # A temporada encerrada usa o novo fluxo oficial; nenhuma
+          # rotina anterior pode publicar os mesmos dois cards.
+          status = requests.get('https://api.cartola.globo.com/mercado/status',
+                                timeout=45, headers={'User-Agent':'PortalSimonSports-CartolaEngine'} )
+          status.raise_for_status()
+          current = status.json()
+          if int(current.get('status_mercado') or 0) == 6:
+              with Path(os.environ['GITHUB_OUTPUT']).open('a',encoding='utf-8') as fh:
+                  fh.write('ready=false\n')
+              print('Status 6: encaminhado ao workflow oficial de encerramento anual.')
+              raise SystemExit(0)
+
           event = os.environ.get('EVENT_NAME', '')
           rodada = 0
           force = event in {'push', 'workflow_dispatch'}
