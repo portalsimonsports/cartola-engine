@@ -40,7 +40,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Dependências
-        run: pip install Pillow requests google-api-python-client google-auth
+        run: pip install Pillow requests google-api-python-client google-auth opencv-python-headless numpy
       - name: Validar o pedido e renderizar somente a arte aprovada
         env:
           EVENT_NAME: ${{ github.event_name }}
@@ -88,7 +88,7 @@ jobs:
               Path('/tmp/contagem_marker').write_text(str(marker))
               Path('/tmp/contagem_metadata').write_text(json.dumps({
                   'ano': ano, 'dias': dias, 'data_inicio': data_inicio,
-                  'fonte': data.get('fonte', 'CBF'), 'renderizador': 'aprovado_v1'},
+                  'fonte': data.get('fonte', 'CBF'), 'renderizador': 'cartola_aprovado_2026_12_04'},
                   ensure_ascii=False, indent=2))
           PY
       - name: Publicar no Telegram somente no disparo automático
@@ -108,7 +108,7 @@ jobs:
           sys.path.insert(0, 'app')
           from gerar_resultados_telegram import enviar_foto
           imagem = Path('/tmp/contagem_file').read_text().strip()
-          enviar_foto(imagem, '🏆 Contagem regressiva para o Brasileirão!')
+          enviar_foto(imagem, '🏆 Contagem regressiva para a próxima temporada do Cartola!')
           Path('/tmp/contagem_enviada').touch()
           PY
       - name: Registrar imagem e confirmação do envio
