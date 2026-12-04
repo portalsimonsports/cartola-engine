@@ -1,0 +1,51 @@
+name: Publicar Encerramento Anual Oficial
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/publicar.encerramento.anual.yml'
+      - 'app/publicar_encerramento_anual.py'
+permissions:
+  contents: write
+concurrency:
+  group: cartola-encerramento-anual-oficial
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      PLANILHA_ID: '1-A7w4kkE28iHRd61yiSoNOvSekrmmADzHxGCRDVrICI'
+      GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+      GOOGLE_APPLICATION_CREDENTIALS: service_account.json
+      ABA_TELEGRAM: ${{ secrets.ABA_TELEGRAM }}
+      CONTA_TELEGRAM: ${{ secrets.CONTA_TELEGRAM }}
+      TELEGRAM_CHAT_FALLBACK: '@dicascartolaportalsimonsports'
+      TZ: America/Sao_Paulo
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Instalar e validar
+        run: |
+          set -e
+          pip install -r requirements.txt
+          pip install pillow numpy requests google-api-python-client google-auth
+          python -m py_compile app/publicar_encerramento_anual.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          PYTHONPATH=app python - <<'PY'
+          from publicar_encerramento_anual import approved
+          for k in ('desempenho_times_rodada','top5_rodada','desempenho_anual','selecao_ano','top5_ano'):
+              approved(k)
+              print('ARTE VALIDADA',k)
+          PY
+      - name: Publicar encerramento oficial
+        run: python app/publicar_encerramento_anual.py
