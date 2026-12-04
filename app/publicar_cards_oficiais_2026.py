@@ -75,7 +75,8 @@ def mito(year,r,market):
     ps=unique_players([player(x,"ATLETA_ID","PONTOS_ATLETA","POSICAO_ID") for x in roster])
     total=n(d["MITO_PONTOS"])
     if not roster or any(abs(n(x["MITO_PONTOS"])-total)>0.1 for x in roster): raise ValueError("Mito divergente do destaque oficial")
-    # Valor do time informado pela API; variação calculada pelos titulares.
+    if abs(sum(p["pontos"]*(1.5 if p["cap"] else 1) for p in ps)-total)>0.15: raise ValueError("Pontuação oficial exige escalação efetiva/substituições")
+    # Custo anterior e valorização calculados pelos 12 atletas efetivos.
     cost,var=finance(ps,market)
     return validate(dict(total=total,esquema=SCHEMES[integer(roster[0]["ESQUEMA_ID"])],custo=cost,variacao=var,players=ps,nome=str(d["MITO_NOME_TIME"])))
 def mitamos(year,r):
@@ -190,29 +191,56 @@ def render(kind,year,r,team,target):
 def save(path,data):
     path.parent.mkdir(parents=True,exist_ok=True)
     path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n")
+def confirmed(path):
+    if not path.exists(): return False
+    try:
+        d=json.loads(path.read_text(encoding="utf-8"))
+        return d.get("telegram_enviado") is True or d.get("status")=="PUBLICADO_COM_SUCESSO"
+    except (ValueError,OSError): return False
 def publish(kind,year,r,team,sub=""):
     suffix=f"{year}_{r}"+("_"+sub.lower() if sub else "")
     flag=FLAGS/f"{kind}_{suffix}.publicado.json"
-    legacy={"selecao_da_rodada":f"selecao_fantastica_rodada_{r}.publicado.json","mitamos":f"mitou_rodada_{r}_{sub.lower()}.publicado.json"}.get(kind)
-    if flag.exists() or (year==2026 and legacy and (FLAGS/legacy).exists()): return
+    compat={"selecao_da_rodada":f"selecao_fantastica_rodada_{r}.publicado.json","mito_da_rodada_do_cartola":f"mito_cartola_rodada_{r}.publicado.json","mitamos":f"mitou_rodada_{r}_{sub.lower()}.publicado.json"}[kind]
+    if confirmed(flag) or (year==2026 and confirmed(FLAGS/compat)): 
+        print(kind,year,r,sub,"já publicado"); return
+    if kind=="mitamos" and year==2026:
+        old=FLAGS/f"mitou_rodada_{r}.publicado.json"
+        if confirmed(old) and base.norm(json.loads(old.read_text()).get("tipo")).replace("TIME_","")==sub:
+            print(kind,year,r,sub,"já publicado no legado"); return
     out=OUT/f"{kind}_{suffix}.png"
     render(kind,year,r,team,out)
-    if os.getenv("PREVIEW_ONLY")=="1": return
-    result=base.enviar_foto(str(out),f"{kind.replace('_',' ').upper()} | {year} — R{r}",parse_mode="")
+    if os.getenv("PREVIEW_ONLY")=="1":
+        print("PREVIEW",out); return
+    claim=FLAGS/f"{kind}_{suffix}.envio_pendente.json"
+    if claim.exists(): raise RuntimeError("Envio anterior sem recibo; conferir Telegram antes de repetir: "+str(claim))
+    if os.getenv("GITHUB_ACTIONS")!="true": raise RuntimeError("Envio somente pelo workflow autorizado")
+    save(claim,dict(ano=year,rodada=r,tipo=kind,modelo="2026-11-30",estado="ENVIO_INICIADO",criado_em=datetime.now(timezone.utc).isoformat()))
+    persist([claim])
+    caption=f"{kind.replace('_',' ').upper()} | {year} — R{r}"
+    if team.get("nome"): caption+="\n"+team["nome"]
+    caption+=f"\n{money(team['total'])} pontos | Custo C$ {money(team['custo'])} | Variação C$ {money(team['variacao'])}"
+    result=base.enviar_foto(str(out),caption,parse_mode="")
     if not result.get("ok") or not result.get("result",{}).get("message_id"): raise RuntimeError("Telegram sem confirmação")
-    receipt=dict(ano=year,rodada=r,tipo=kind,modelo="2026-11-30",telegram_enviado=True,message_id=result["result"]["message_id"],publicado_em=datetime.now(timezone.utc).isoformat())
+    receipt=dict(ano=year,rodada=r,tipo=kind,modelo="2026-11-30",telegram_enviado=True,message_id=result["result"]["message_id"],publicado_em=datetime.now(timezone.utc).isoformat(),pontos=team["total"],custo=team["custo"],variacao=team["variacao"])
     save(flag,receipt)
-    paths=[flag,out]
+    claim.unlink()
+    paths=[flag,out,claim]
     if year==2026:
-        compat={"selecao_da_rodada":f"selecao_fantastica_rodada_{r}.publicado.json","mito_da_rodada_do_cartola":f"mito_cartola_rodada_{r}.publicado.json","mitamos":f"mitou_rodada_{r}_{sub.lower()}.publicado.json"}[kind]
         cp=FLAGS/compat; save(cp,receipt); paths.append(cp)
     persist(paths)
+    print("PUBLICADO",kind,year,r,sub,receipt["message_id"])
 def persist(paths):
     if os.getenv("GITHUB_ACTIONS")!="true": return
-    subprocess.run(["git","add","--",*map(str,paths)],check=True)
-    subprocess.run(["git","commit","-m","Cartola: registra card oficial confirmado"],check=True)
-    subprocess.run(["git","pull","--rebase","origin","main"],check=True)
-    subprocess.run(["git","push","origin","HEAD:main"],check=True)
+    import time
+    subprocess.run(["git","add","-A","--",*map(str,paths)],check=True)
+    subprocess.run(["git","commit","-m","Cartola: registra estado individual do card oficial"],check=True)
+    for attempt in range(5):
+        subprocess.run(["git","fetch","origin","main"],check=True)
+        rebased=subprocess.run(["git","rebase","origin/main"]).returncode==0
+        if rebased and subprocess.run(["git","push","origin","HEAD:main"]).returncode==0: return
+        if not rebased: subprocess.run(["git","rebase","--abort"],check=False)
+        time.sleep(3*(attempt+1))
+    raise RuntimeError("Não foi possível persistir o estado no GitHub")
 def main():
     status=requests.get("https://api.cartola.globo.com/mercado/status",timeout=45)
     status.raise_for_status(); d=status.json()
@@ -220,6 +248,10 @@ def main():
     if s==6 and r==integer(d["rodada_final"]) and d.get("game_over") is True and d.get("bola_rolando") is False: pass
     elif s==1 and r>1: r-=1
     else: print("Sem rodada elegível"); return
+    manual=int(os.getenv("RODADA_MANUAL") or "0")
+    if manual:
+        if not 1<=manual<=r: raise ValueError("Rodada manual não encerrada")
+        r=manual
     market={integer(x["ATLETA_ID"]):x for x in rows("HIST_ATLETAS_API",year,r,"N")}
     failures=[]
     for kind,loader in [("selecao_da_rodada",lambda:selection(year,r,market)),("mito_da_rodada_do_cartola",lambda:mito(year,r,market))]:
