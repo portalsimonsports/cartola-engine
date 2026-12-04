@@ -1,42 +1,42 @@
 name: Publicar Mitou na Rodada
-
 on:
   schedule:
     - cron: '*/10 * * * *'
   workflow_run:
     workflows:
       - Publicar Desempenho da Rodada Anterior
-    types:
-      - completed
+    types: [completed]
   push:
     paths:
-      - 'data/flags/disparar_mitou_retroativo.json'
+      - '.github/workflows/publicar.mitou.rodada.yml'
+      - 'app/publicar_cards_oficiais_2026.py'
   workflow_dispatch:
     inputs:
       rodada:
-        description: 'Rodada específica; 0 = automática'
+        description: 'Rodada já encerrada; 0 = automática'
         required: false
         default: '0'
-      retroativo:
-        description: 'Publicar todas as rodadas históricas elegíveis ainda sem flag'
-        required: false
-        type: boolean
-        default: false
-
 permissions:
   contents: write
   actions: read
-
 concurrency:
   group: publicar-mitou-rodada
   cancel-in-progress: false
-
 jobs:
   publicar:
     if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 25
-
+    timeout-minutes: 30
+    env:
+      PLANILHA_ID: '1-A7w4kkE28iHRd61yiSoNOvSekrmmADzHxGCRDVrICI'
+      TELEGRAM_PLANILHA_ID: ${{ secrets.PLANILHA_ID }}
+      GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+      GOOGLE_APPLICATION_CREDENTIALS: service_account.json
+      ABA_TELEGRAM: ${{ secrets.ABA_TELEGRAM }}
+      CONTA_TELEGRAM: ${{ secrets.CONTA_TELEGRAM }}
+      TELEGRAM_CHAT_FALLBACK: '@dicascartolaportalsimonsports'
+      RODADA_MANUAL: ${{ github.event.inputs.rodada || '0' }}
+      TZ: America/Sao_Paulo
     steps:
       - name: Checkout main
         uses: actions/checkout@v4
@@ -44,128 +44,40 @@ jobs:
           ref: main
           fetch-depth: 0
           persist-credentials: true
-
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-
-      - name: Instalar dependências
+      - name: Instalar dependências e validar código
         run: |
           set -e
-          python -m pip install --upgrade pip setuptools wheel
-          pip install --upgrade -r requirements.txt
-          pip install --upgrade pillow
-          python -m py_compile app/publicar_mitou_rodada.py
-          python -m py_compile app/publicar_mitou_todos_rodada.py
-          python -m py_compile app/publicar_selecao_fantastica.py
-
-      - name: Resolver modo de execução
-        id: modo
-        env:
-          EVENT_NAME: ${{ github.event_name }}
-          MANUAL_RODADA: ${{ github.event.inputs.rodada }}
-          MANUAL_RETRO: ${{ github.event.inputs.retroativo }}
-        run: |
-          set -e
-          if [ "$EVENT_NAME" = "push" ]; then
-            echo 'retroativo=true' >> "$GITHUB_OUTPUT"
-            echo 'rodada=0' >> "$GITHUB_OUTPUT"
-          elif [ "$EVENT_NAME" = "workflow_dispatch" ]; then
-            echo "retroativo=${MANUAL_RETRO:-false}" >> "$GITHUB_OUTPUT"
-            echo "rodada=${MANUAL_RODADA:-0}" >> "$GITHUB_OUTPUT"
-          elif [ "$EVENT_NAME" = "schedule" ]; then
-            echo 'retroativo=true' >> "$GITHUB_OUTPUT"
-            echo 'rodada=0' >> "$GITHUB_OUTPUT"
-          else
-            echo 'retroativo=true' >> "$GITHUB_OUTPUT"
-            echo 'rodada=0' >> "$GITHUB_OUTPUT"
-          fi
-
-      - name: Descobrir rodada anterior na abertura
-        id: rodada_auto
-        if: steps.modo.outputs.retroativo != 'true' && steps.modo.outputs.rodada == '0' && github.event_name != 'schedule'
-        run: |
-          set -e
-          python - <<'PY'
-          import os, requests
-          from pathlib import Path
-          r = requests.get('https://api.cartola.globo.com/mercado/status', headers={'User-Agent':'PortalSimonSports-CartolaEngine/2026'}, timeout=45)
-          r.raise_for_status()
-          d = r.json()
-          atual = int(d.get('rodada_atual') or d.get('rodada') or 0)
-          aberto = int(d.get('status_mercado') or 0) == 1
-          rodada = atual - 1 if aberto and atual > 1 else 0
-          with Path(os.environ['GITHUB_OUTPUT']).open('a', encoding='utf-8') as fh:
-              fh.write(f'rodada={rodada}\n')
-          print(f'Rodada anterior elegível: {rodada}')
-          PY
-
-      - name: Publicar TODOS os cards Mitou elegíveis
-        env:
-          PLANILHA_ID: '1-A7w4kkE28iHRd61yiSoNOvSekrmmADzHxGCRDVrICI'
-          TELEGRAM_PLANILHA_ID: ${{ secrets.PLANILHA_ID }}
-          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
-          GOOGLE_APPLICATION_CREDENTIALS: service_account.json
-          ABA_TELEGRAM: ${{ secrets.ABA_TELEGRAM }}
-          CONTA_TELEGRAM: ${{ secrets.CONTA_TELEGRAM }}
-          TELEGRAM_CHAT_FALLBACK: '@dicascartolaportalsimonsports'
-          RODADA_MANUAL: ${{ steps.modo.outputs.rodada }}
-          RODADA_AUTO: ${{ steps.rodada_auto.outputs.rodada }}
-          RETROATIVO: ${{ steps.modo.outputs.retroativo }}
-        run: |
-          set -e
-          test -n "$TELEGRAM_PLANILHA_ID"
-          export PYTHONPATH="$PWD/app:${PYTHONPATH:-}"
-          if [ "$RETROATIVO" = "true" ]; then
-            python app/publicar_mitou_todos_rodada.py --retroativo
-          elif [ "$RODADA_MANUAL" != "0" ] && [ -n "$RODADA_MANUAL" ]; then
-            python app/publicar_mitou_todos_rodada.py --rodada "$RODADA_MANUAL"
-          elif [ "$RODADA_AUTO" != "0" ] && [ -n "$RODADA_AUTO" ]; then
-            python app/publicar_mitou_todos_rodada.py --rodada "$RODADA_AUTO"
-          else
-            echo 'Sem rodada elegível para processar.'
-          fi
-
-      - name: Publicar Seleção Fantástica quando a rodada estiver encerrada
-        env:
-          PLANILHA_ID: '1-A7w4kkE28iHRd61yiSoNOvSekrmmADzHxGCRDVrICI'
-          TELEGRAM_PLANILHA_ID: ${{ secrets.PLANILHA_ID }}
-          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
-          GOOGLE_APPLICATION_CREDENTIALS: service_account.json
-          ABA_TELEGRAM: ${{ secrets.ABA_TELEGRAM }}
-          CONTA_TELEGRAM: ${{ secrets.CONTA_TELEGRAM }}
-          TELEGRAM_CHAT_FALLBACK: '@dicascartolaportalsimonsports'
-        run: |
-          set -e
-          export PYTHONPATH="$PWD/app:${PYTHONPATH:-}"
-          python app/publicar_selecao_fantastica.py
-
-      - name: Registrar imagens e flags
-        if: success()
-        run: |
-          set -e
+          pip install -r requirements.txt
+          pip install pillow numpy requests google-api-python-client google-auth
+          python -m py_compile app/publicar_cards_oficiais_2026.py
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          for arquivo in data/flags/mitou_rodada_*.publicado.json data/flags/mitou_rodada_*.processado.json output/mitou_na_rodada_*.png data/flags/selecao_fantastica_rodada_*.publicado.json output/selecao_fantastica_rodada_*.png; do
-            if [ -f "$arquivo" ]; then
-              git add -- "$arquivo"
-            fi
-          done
-          if git diff --cached --quiet; then
-            echo 'Nenhum card/flag Mitou novo para registrar.'
-            exit 0
-          fi
-          git commit -m 'Telegram: publicar todos os Times Simples que mitaram'
-          enviado=0
-          for tentativa in 1 2 3 4 5; do
-            git fetch origin main
-            if git rebase origin/main && git push origin HEAD:main; then
-              enviado=1
-              break
-            fi
-            git rebase --abort 2>/dev/null || true
-            git reset --hard HEAD
-            sleep $((tentativa * 3))
-          done
-          test "$enviado" -eq 1
+      - name: Validar as três artes e as sete formações sem enviar
+        run: |
+          set -e
+          PYTHONPATH=app python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          from publicar_cards_oficiais_2026 import load_art, render, SCHEMES
+          for kind in ('selecao_da_rodada','mitamos','mito_da_rodada_do_cartola'):
+              original=load_art(kind)
+              for esquema in SCHEMES.values():
+                  a,b,c=map(int,esquema.split('-'))
+                  ps=[]
+                  for p,q in [('GOL',1),('ZAG',a),('MEI',b),('ATA',c),('TEC',1)]:
+                      for j in range(q):
+                          ps.append(dict(id=len(ps)+1,nome='TESTE '+p+' '+str(j+1),pos=p,pontos=8.0,cap=False))
+                  ps[-2]['cap']=True
+                  team=dict(total=100.0,custo=120.0,variacao=-3.5,players=ps,esquema=esquema,nome='TIME ECONÔMICO')
+                  p=render(kind,2026,38,team,Path('/tmp')/f'{kind}_{esquema}.png')
+                  assert Image.open(p).size==(1016,1930)
+          print('21 testes de renderização; nenhuma publicação real')
+          PY
+      - name: Gerar prévias com dados reais e publicar cards elegíveis
+        run: |
+          set -e
+          python app/publicar_cards_oficiais_2026.py
