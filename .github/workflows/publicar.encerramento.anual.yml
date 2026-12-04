@@ -18,6 +18,7 @@ jobs:
     timeout-minutes: 35
     env:
       PLANILHA_ID: '1-A7w4kkE28iHRd61yiSoNOvSekrmmADzHxGCRDVrICI'
+      TELEGRAM_PLANILHA_ID: ${{ secrets.PLANILHA_ID }}
       GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
       GOOGLE_APPLICATION_CREDENTIALS: service_account.json
       ABA_TELEGRAM: ${{ secrets.ABA_TELEGRAM }}
