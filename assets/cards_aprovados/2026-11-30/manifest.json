@@ -1,0 +1,34 @@
+{
+  "aprovado_em": "2026-11-30",
+  "referencia_reenviada_em": "2026-12-04",
+  "sha256_origem": "16f716b9b9974614626bd9852cb5288bd480ba43ba555f427805518bd231e89f",
+  "tipo": "referencia_visual_oficial",
+  "publicar_arte_estatica": false,
+  "regra": "Usar exclusivamente estes modelos, individualmente; nunca publicar dados de exemplo; proibir fallback genérico; preencher dados oficiais e validar antes do envio.",
+  "cards": [
+    {
+      "id": "selecao_da_rodada",
+      "path": "assets/cards_aprovados/2026-11-30/selecao_da_rodada.png",
+      "blob_sha": "cb81e01f684feb34001098b1bcd9d4df40465c88",
+      "sha256": "d8462346e80e894a19517ef20911fe6668d355426009267a11563a03a5872034",
+      "width": 508,
+      "height": 965
+    },
+    {
+      "id": "mitamos",
+      "path": "assets/cards_aprovados/2026-11-30/mitamos.png",
+      "blob_sha": "38bf6de09c7610d3173e20d4c3b74efb6f35f739",
+      "sha256": "354f6682931b65ea227e1eead70ae9a0a9dea2d58ba55c780bbcab0a64e27a6d",
+      "width": 510,
+      "height": 965
+    },
+    {
+      "id": "mito_da_rodada_do_cartola",
+      "path": "assets/cards_aprovados/2026-11-30/mito_da_rodada_do_cartola.png",
+      "blob_sha": "efc18ed3b7ca2c42fee7d198ace48418c4e3c099",
+      "sha256": "5ae2238bf2c70187fd53682e906b827fc9f57e3df28fbfdc3f8e1cadc8ccfc58",
+      "width": 508,
+      "height": 965
+    }
+  ]
+}
