@@ -1,6 +1,8 @@
 name: Publicar Desempenho da Rodada Anterior
 
 on:
+  schedule:
+    - cron: '*/15 * * * *'
   workflow_run:
     workflows:
       - Gerar Resultados Live
@@ -94,11 +96,17 @@ jobs:
               data = status.json()
               mercado_aberto = int(data.get('status_mercado') or 0) == 1
               atual = int(data.get('rodada_atual') or data.get('rodada') or 0)
-              if not mercado_aberto or atual <= 1:
-                  print('Mercado ainda não está aberto para uma nova rodada; nada a publicar.')
-                  rodada = 0
-              else:
+              final = int(data.get('rodada_final') or 0)
+              encerramento = (int(data.get('status_mercado') or 0) == 6
+                              and atual > 0 and atual == final
+                              and data.get('game_over') is True
+                              and data.get('bola_rolando') is False)
+              if encerramento:
+                  rodada = atual
+              elif event != 'schedule' and mercado_aberto and atual > 1:
                   rodada = atual - 1
+              else:
+                  rodada = 0
 
           output = Path(os.environ['GITHUB_OUTPUT'])
           if rodada <= 0:
@@ -108,7 +116,17 @@ jobs:
 
           team_image = Path(f'output/aprovada_desempenho_final_times_rodada_{rodada}.png')
           top5_image = Path(f'output/desempenho_final_top5_rodada_{rodada}_p1.png')
-          if not force and team_image.exists() and top5_image.exists():
+          receipt = Path(f'data/flags/desempenho_rodada_{rodada}.publicado.json')
+          if receipt.exists():
+              try:
+                  confirmed = json.loads(receipt.read_text(encoding='utf-8')).get('telegram_enviado') is True
+              except (ValueError, OSError):
+                  confirmed = False
+              if confirmed:
+                  with output.open('a', encoding='utf-8') as fh:
+                      fh.write(f'ready=false\nrodada={rodada}\n')
+                  raise SystemExit(0)
+          if not force and event != 'schedule' and team_image.exists() and top5_image.exists():
               print(f'Desempenho da rodada {rodada} já publicado e arquivado.')
               with output.open('a', encoding='utf-8') as fh:
                   fh.write('ready=false\n')
