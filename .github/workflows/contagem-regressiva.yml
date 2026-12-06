@@ -7,13 +7,18 @@ on:
     types: [cartola_countdown_publish]
   workflow_dispatch:
     inputs:
+      publicar:
+        description: Publicar efetivamente no Telegram (somente domingo, sem duplicar)
+        type: boolean
+        required: true
+        default: false
       ano:
-        description: Ano da próxima temporada (somente teste sem publicar)
+        description: Ano da próxima temporada (prévia)
         type: string
         required: true
         default: '2027'
       dias:
-        description: Dias restantes (somente teste sem publicar)
+        description: Dias restantes (prévia; envio real calcula automaticamente)
         type: string
         required: true
         default: '95'
@@ -45,6 +50,7 @@ jobs:
         run: pip install Pillow requests google-api-python-client google-auth opencv-python-headless numpy
       - name: Validar o pedido e renderizar somente a arte aprovada
         env:
+          PUBLICAR_MANUAL: ${{ inputs.publicar }}
           EVENT_NAME: ${{ github.event_name }}
           PAYLOAD_JSON: ${{ toJSON(github.event.client_payload) }}
           MANUAL_ANO: ${{ inputs.ano }}
@@ -61,15 +67,19 @@ jobs:
           today = now.date()
           scheduled = os.environ['EVENT_NAME'] == 'schedule'
 
-          manual = os.environ['EVENT_NAME'] == 'workflow_dispatch'
-          root = json.loads(os.environ.get('PAYLOAD_JSON') or '{}') if not manual else {}
+          manual_event = os.environ['EVENT_NAME'] == 'workflow_dispatch'
+          manual_send = manual_event and os.environ.get('PUBLICAR_MANUAL') == 'true'
+          manual = manual_event and not manual_send
+          root = json.loads(os.environ.get('PAYLOAD_JSON') or '{}') if not manual_event else {}
+          if not isinstance(root, dict):
+              root = {}
           data = root.get('payload') if isinstance(root.get('payload'), dict) else root
-          if scheduled:
+          if scheduled or manual_send:
               if now.weekday() != 6 or now.hour < 9:
                   Path('/tmp/contagem_skip').touch()
                   sys.exit(0)
               # Configuração de contingência exclusiva da temporada 2027.
-              estreia_config = date(2027, 1, 27)
+              estreia_config = datetime.strptime(os.environ['MANUAL_DATA'], '%d/%m/%Y').date() if manual_send else date(2027, 1, 27)
               if today >= estreia_config:
                   Path('/tmp/contagem_skip').touch()
                   sys.exit(0)
@@ -113,8 +123,8 @@ jobs:
                   'fonte': data.get('fonte', 'CBF'), 'renderizador': 'cartola_aprovado_2026_12_04'},
                   ensure_ascii=False, indent=2))
           PY
-      - name: Publicar no Telegram somente no disparo automático
-        if: github.event_name == 'repository_dispatch' || github.event_name == 'schedule'
+      - name: Publicar no Telegram no disparo automático ou manual autorizado
+        if: github.event_name == 'repository_dispatch' || github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.publicar == true)
         env:
           PLANILHA_ID: ${{ secrets.PLANILHA_ID }}
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
@@ -134,7 +144,7 @@ jobs:
           Path('/tmp/contagem_enviada').touch()
           PY
       - name: Registrar imagem e confirmação do envio
-        if: github.event_name == 'repository_dispatch' || github.event_name == 'schedule'
+        if: github.event_name == 'repository_dispatch' || github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.publicar == true)
         shell: bash
         run: |
           if [ ! -f /tmp/contagem_enviada ]; then exit 0; fi
